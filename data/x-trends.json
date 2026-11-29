@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:37:47.934408+00:00",
+  "updated_at": "2026-11-29T16:31:54.761535+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,71 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "economy of saudi arabia",
-          "created_at": "Sat, 28 Nov 2026 22:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "വിമാനം",
-          "created_at": "Sat, 28 Nov 2026 22:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي بشكتاش",
-          "created_at": "Sat, 28 Nov 2026 22:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "prasidh krishna",
-          "created_at": "Sat, 28 Nov 2026 21:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "civil defense saudi weather alert",
-          "created_at": "Sat, 28 Nov 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "météo",
-          "created_at": "Sat, 28 Nov 2026 20:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قوات التحالف",
-          "created_at": "Sat, 28 Nov 2026 20:30:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الطقس",
-          "created_at": "Sat, 28 Nov 2026 20:30:00 -0800",
+          "text": "بث مباشر",
+          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
           "metrics": {
             "search_volume": "10000+",
             "growth_percent": null
@@ -80,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "التقويم",
-          "created_at": "Sat, 28 Nov 2026 20:10:00 -0800",
+          "text": "roma vs monza",
+          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +26,73 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather",
-          "created_at": "Sat, 28 Nov 2026 19:50:00 -0800",
+          "text": "كومان",
+          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "fenerbahçe - erzurumspor",
+          "created_at": "Sun, 29 Nov 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "deportivo – barcelone",
+          "created_at": "Sun, 29 Nov 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "arsenal vs man city",
+          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "آرسنال ضد مان سيتي",
+          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "البحرين لبنان",
+          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مباريات الدوري الإنجليزي",
+          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "pierre-emerick aubameyang",
+          "created_at": "Sun, 29 Nov 2026 07:30:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
             "growth_percent": null
           }
         }
