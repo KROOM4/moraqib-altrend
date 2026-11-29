@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:31:54.761535+00:00",
+  "updated_at": "2026-11-29T22:54:55.888828+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,71 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بث مباشر",
-          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "roma vs monza",
-          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كومان",
-          "created_at": "Sun, 29 Nov 2026 08:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "fenerbahçe - erzurumspor",
-          "created_at": "Sun, 29 Nov 2026 08:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "deportivo – barcelone",
-          "created_at": "Sun, 29 Nov 2026 08:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "arsenal vs man city",
-          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "آرسنال ضد مان سيتي",
-          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "البحرين لبنان",
-          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "text": "como 1907 vs juventus fc standings",
+          "created_at": "Sun, 29 Nov 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,19 +17,82 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مباريات الدوري الإنجليزي",
-          "created_at": "Sun, 29 Nov 2026 07:40:00 -0800",
+          "text": "serie a",
+          "created_at": "Sun, 29 Nov 2026 13:40:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "pierre-emerick aubameyang",
-          "created_at": "Sun, 29 Nov 2026 07:30:00 -0800",
+          "text": "neymar",
+          "created_at": "Sun, 29 Nov 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "borussia dortmund vs leverkusen standings",
+          "created_at": "Sun, 29 Nov 2026 12:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "قبول",
+          "created_at": "Sun, 29 Nov 2026 12:40:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "celta vigo vs villarreal cf standings",
+          "created_at": "Sun, 29 Nov 2026 12:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "real sociedad vs sevilla",
+          "created_at": "Sun, 29 Nov 2026 12:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "flight cancellation and delay",
+          "created_at": "Sun, 29 Nov 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الطقس المدينة المنورة",
+          "created_at": "Sun, 29 Nov 2026 11:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الهلال السوداني",
+          "created_at": "Sun, 29 Nov 2026 11:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
