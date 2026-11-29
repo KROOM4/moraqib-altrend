@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-11-28T18:31:19.157305+00:00",
+  "updated_at": "2026-11-29T00:03:57.983238+00:00",
   "trends": {
-    "الاهلي": {
-      "volume": 2000.0,
-      "raw_volume": "2000+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "psv vs go ahead eagles": {
+    "قبول": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
     },
-    "angers vs lens": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "gold": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "météo demain": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "نادي الاهلي": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "filgoal": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "al-ahli vs al-taawoun": {
-      "volume": 2000.0,
-      "raw_volume": "2000+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "england vs new zealand": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
-    },
-    "إيبسويتش تاون ضد أستون فيلا": {
+    "dhruv jurel": {
       "volume": 1000.0,
       "raw_volume": "1000+",
-      "updated_at": "2026-11-28T18:31:19.157305+00:00"
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "مارسيل كولر": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "بالميراس": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "inter milan vs genoa cfc standings": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "لا ليغا": {
+      "volume": 1000.0,
+      "raw_volume": "1000+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "real madrid vs deportivo alavés standings": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "ligue 1": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "mariano díaz": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
+    },
+    "arvind kejriwal": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-11-29T00:03:57.983238+00:00"
     }
   }
 }

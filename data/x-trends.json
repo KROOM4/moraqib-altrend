@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:31:19.157305+00:00",
+  "updated_at": "2026-11-29T00:03:57.983238+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الاهلي",
-          "created_at": "Sat, 28 Nov 2026 10:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "psv vs go ahead eagles",
-          "created_at": "Sat, 28 Nov 2026 10:10:00 -0800",
+          "text": "قبول",
+          "created_at": "Sat, 28 Nov 2026 15:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,73 +17,82 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "angers vs lens",
-          "created_at": "Sat, 28 Nov 2026 10:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "gold",
-          "created_at": "Sat, 28 Nov 2026 10:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "météo demain",
-          "created_at": "Sat, 28 Nov 2026 09:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي الاهلي",
-          "created_at": "Sat, 28 Nov 2026 09:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "filgoal",
-          "created_at": "Sat, 28 Nov 2026 09:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-ahli vs al-taawoun",
-          "created_at": "Sat, 28 Nov 2026 09:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "england vs new zealand",
-          "created_at": "Sat, 28 Nov 2026 09:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إيبسويتش تاون ضد أستون فيلا",
-          "created_at": "Sat, 28 Nov 2026 09:00:00 -0800",
+          "text": "dhruv jurel",
+          "created_at": "Sat, 28 Nov 2026 15:30:00 -0800",
           "metrics": {
             "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مارسيل كولر",
+          "created_at": "Sat, 28 Nov 2026 14:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "بالميراس",
+          "created_at": "Sat, 28 Nov 2026 14:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "inter milan vs genoa cfc standings",
+          "created_at": "Sat, 28 Nov 2026 14:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "لا ليغا",
+          "created_at": "Sat, 28 Nov 2026 14:00:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "real madrid vs deportivo alavés standings",
+          "created_at": "Sat, 28 Nov 2026 13:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ligue 1",
+          "created_at": "Sat, 28 Nov 2026 13:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "mariano díaz",
+          "created_at": "Sat, 28 Nov 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "arvind kejriwal",
+          "created_at": "Sat, 28 Nov 2026 13:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
             "growth_percent": null
           }
         }
