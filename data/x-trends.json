@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:03:57.983238+00:00",
+  "updated_at": "2026-11-29T07:37:47.934408+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,26 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قبول",
-          "created_at": "Sat, 28 Nov 2026 15:40:00 -0800",
+          "text": "economy of saudi arabia",
+          "created_at": "Sat, 28 Nov 2026 22:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "വിമാനം",
+          "created_at": "Sat, 28 Nov 2026 22:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نادي بشكتاش",
+          "created_at": "Sat, 28 Nov 2026 22:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,8 +35,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "dhruv jurel",
-          "created_at": "Sat, 28 Nov 2026 15:30:00 -0800",
+          "text": "prasidh krishna",
+          "created_at": "Sat, 28 Nov 2026 21:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "civil defense saudi weather alert",
+          "created_at": "Sat, 28 Nov 2026 21:10:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -26,44 +53,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مارسيل كولر",
-          "created_at": "Sat, 28 Nov 2026 14:30:00 -0800",
+          "text": "météo",
+          "created_at": "Sat, 28 Nov 2026 20:40:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بالميراس",
-          "created_at": "Sat, 28 Nov 2026 14:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "inter milan vs genoa cfc standings",
-          "created_at": "Sat, 28 Nov 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "لا ليغا",
-          "created_at": "Sat, 28 Nov 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "real madrid vs deportivo alavés standings",
-          "created_at": "Sat, 28 Nov 2026 13:50:00 -0800",
+          "text": "قوات التحالف",
+          "created_at": "Sat, 28 Nov 2026 20:30:00 -0800",
           "metrics": {
             "search_volume": "5000+",
             "growth_percent": null
@@ -71,17 +71,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ligue 1",
-          "created_at": "Sat, 28 Nov 2026 13:20:00 -0800",
+          "text": "الطقس",
+          "created_at": "Sat, 28 Nov 2026 20:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "10000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "mariano díaz",
-          "created_at": "Sat, 28 Nov 2026 13:10:00 -0800",
+          "text": "التقويم",
+          "created_at": "Sat, 28 Nov 2026 20:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "arvind kejriwal",
-          "created_at": "Sat, 28 Nov 2026 13:00:00 -0800",
+          "text": "weather",
+          "created_at": "Sat, 28 Nov 2026 19:50:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "20000+",
             "growth_percent": null
           }
         }
