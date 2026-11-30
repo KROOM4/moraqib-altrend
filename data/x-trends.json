@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:17:32.801568+00:00",
+  "updated_at": "2026-11-30T16:15:32.778736+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حضوري",
-          "created_at": "Sun, 29 Nov 2026 20:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather",
-          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الطقس",
-          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
-          "metrics": {
-            "search_volume": "50000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "मौसम",
-          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
+          "text": "jo bachay hain sang samait lo netflix",
+          "created_at": "Mon, 30 Nov 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "погода",
-          "created_at": "Sun, 29 Nov 2026 19:20:00 -0800",
+          "text": "الجيش السوداني",
+          "created_at": "Mon, 30 Nov 2026 07:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,35 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "warriors vs clippers",
-          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صحيفة عكاظ",
-          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather today",
-          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أولي واتكينز",
-          "created_at": "Sun, 29 Nov 2026 19:00:00 -0800",
+          "text": "göztepe vs trabzonspor",
+          "created_at": "Mon, 30 Nov 2026 07:20:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -89,8 +35,62 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طائرة",
-          "created_at": "Sun, 29 Nov 2026 18:40:00 -0800",
+          "text": "جوزتيبي ضد طرابزون سبور",
+          "created_at": "Mon, 30 Nov 2026 07:10:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "mexico u-17 vs argentina u-17",
+          "created_at": "Mon, 30 Nov 2026 06:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رؤية السعودية 2030",
+          "created_at": "Mon, 30 Nov 2026 06:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كاس العالم للناشئين",
+          "created_at": "Mon, 30 Nov 2026 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "abu dhabi knight riders vs mi emirates",
+          "created_at": "Mon, 30 Nov 2026 06:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "امرأة",
+          "created_at": "Mon, 30 Nov 2026 06:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "عبد الله السعيد",
+          "created_at": "Mon, 30 Nov 2026 06:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
