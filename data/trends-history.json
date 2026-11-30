@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-11-29T22:54:55.888828+00:00",
+  "updated_at": "2026-11-30T04:17:32.801568+00:00",
   "trends": {
-    "como 1907 vs juventus fc standings": {
+    "حضوري": {
       "volume": 500.0,
       "raw_volume": "500+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     },
-    "serie a": {
+    "weather": {
+      "volume": 10000.0,
+      "raw_volume": "10000+",
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
+    },
+    "الطقس": {
+      "volume": 50000.0,
+      "raw_volume": "50000+",
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
+    },
+    "मौसम": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
+    },
+    "погода": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
+    },
+    "warriors vs clippers": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     },
-    "neymar": {
+    "صحيفة عكاظ": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     },
-    "borussia dortmund vs leverkusen standings": {
+    "weather today": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     },
-    "قبول": {
-      "volume": 1000.0,
-      "raw_volume": "1000+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
-    },
-    "celta vigo vs villarreal cf standings": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
-    },
-    "real sociedad vs sevilla": {
+    "أولي واتكينز": {
       "volume": 500.0,
       "raw_volume": "500+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     },
-    "flight cancellation and delay": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
-    },
-    "الطقس المدينة المنورة": {
+    "طائرة": {
       "volume": 500.0,
       "raw_volume": "500+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
-    },
-    "الهلال السوداني": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-11-29T22:54:55.888828+00:00"
+      "updated_at": "2026-11-30T04:17:32.801568+00:00"
     }
   }
 }

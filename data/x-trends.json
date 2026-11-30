@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:54:55.888828+00:00",
+  "updated_at": "2026-11-30T04:17:32.801568+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "como 1907 vs juventus fc standings",
-          "created_at": "Sun, 29 Nov 2026 14:00:00 -0800",
+          "text": "حضوري",
+          "created_at": "Sun, 29 Nov 2026 20:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -17,8 +17,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "serie a",
-          "created_at": "Sun, 29 Nov 2026 13:40:00 -0800",
+          "text": "weather",
+          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الطقس",
+          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
+          "metrics": {
+            "search_volume": "50000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "मौसम",
+          "created_at": "Sun, 29 Nov 2026 19:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "погода",
+          "created_at": "Sun, 29 Nov 2026 19:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "warriors vs clippers",
+          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,8 +62,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "neymar",
-          "created_at": "Sun, 29 Nov 2026 13:10:00 -0800",
+          "text": "صحيفة عكاظ",
+          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,8 +71,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "borussia dortmund vs leverkusen standings",
-          "created_at": "Sun, 29 Nov 2026 12:50:00 -0800",
+          "text": "weather today",
+          "created_at": "Sun, 29 Nov 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,26 +80,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قبول",
-          "created_at": "Sun, 29 Nov 2026 12:40:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "celta vigo vs villarreal cf standings",
-          "created_at": "Sun, 29 Nov 2026 12:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "real sociedad vs sevilla",
-          "created_at": "Sun, 29 Nov 2026 12:10:00 -0800",
+          "text": "أولي واتكينز",
+          "created_at": "Sun, 29 Nov 2026 19:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -71,28 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "flight cancellation and delay",
-          "created_at": "Sun, 29 Nov 2026 12:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الطقس المدينة المنورة",
-          "created_at": "Sun, 29 Nov 2026 11:50:00 -0800",
+          "text": "طائرة",
+          "created_at": "Sun, 29 Nov 2026 18:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الهلال السوداني",
-          "created_at": "Sun, 29 Nov 2026 11:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
             "growth_percent": null
           }
         }
