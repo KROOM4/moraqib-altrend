@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:03:22.774514+00:00",
+  "updated_at": "2026-12-02T04:36:01.974659+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "chess com",
-          "created_at": "Mon, 30 Nov 2026 22:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "saudi arabia houthis",
-          "created_at": "Mon, 30 Nov 2026 22:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عبد الحليم حافظ",
-          "created_at": "Mon, 30 Nov 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جامعة ام القرى",
-          "created_at": "Mon, 30 Nov 2026 21:10:00 -0800",
+          "text": "warriors vs jazz",
+          "created_at": "Tue, 1 Dec 2026 20:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "team",
-          "created_at": "Mon, 30 Nov 2026 21:00:00 -0800",
+          "text": "погода",
+          "created_at": "Tue, 1 Dec 2026 20:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ضمان اجتماعي",
-          "created_at": "Mon, 30 Nov 2026 20:50:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "1",
-          "created_at": "Mon, 30 Nov 2026 20:50:00 -0800",
+          "text": "hava durumu",
+          "created_at": "Tue, 1 Dec 2026 19:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -71,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "t",
-          "created_at": "Mon, 30 Nov 2026 20:40:00 -0800",
+          "text": "météo",
+          "created_at": "Tue, 1 Dec 2026 19:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -80,19 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منصة",
-          "created_at": "Mon, 30 Nov 2026 20:30:00 -0800",
+          "text": "الطقس",
+          "created_at": "Tue, 1 Dec 2026 19:30:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "20000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "teams",
-          "created_at": "Mon, 30 Nov 2026 20:30:00 -0800",
+          "text": "weather",
+          "created_at": "Tue, 1 Dec 2026 19:30:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "20000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "موسم",
+          "created_at": "Tue, 1 Dec 2026 19:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "احوال الطقس جدة",
+          "created_at": "Tue, 1 Dec 2026 19:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "iran",
+          "created_at": "Tue, 1 Dec 2026 19:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الطقس اليوم",
+          "created_at": "Tue, 1 Dec 2026 19:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
             "growth_percent": null
           }
         }
