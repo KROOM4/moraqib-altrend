@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-02T04:36:01.974659+00:00",
+  "updated_at": "2026-12-03T04:22:34.964636+00:00",
   "trends": {
-    "warriors vs jazz": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "погода": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "hava durumu": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "météo": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "الطقس": {
-      "volume": 20000.0,
-      "raw_volume": "20000+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "weather": {
-      "volume": 20000.0,
-      "raw_volume": "20000+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "موسم": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
-    },
-    "احوال الطقس جدة": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
+    "سفينة": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
     },
     "iran": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
     },
-    "الطقس اليوم": {
+    "weather": {
       "volume": 10000.0,
       "raw_volume": "10000+",
-      "updated_at": "2026-12-02T04:36:01.974659+00:00"
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "pelicans vs lakers": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "weather today": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "today weather": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "santos fc vs botafogo standings": {
+      "volume": 1000.0,
+      "raw_volume": "1000+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "united bank limited": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "76ers vs nuggets": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+    },
+    "top chef vip": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-03T04:22:34.964636+00:00"
     }
   }
 }
