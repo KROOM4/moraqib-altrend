@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:22:34.964636+00:00",
+  "updated_at": "2026-12-04T05:36:36.757150+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سفينة",
-          "created_at": "Wed, 2 Dec 2026 20:00:00 -0800",
+          "text": "واتساب",
+          "created_at": "Thu, 3 Dec 2026 21:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -17,44 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "iran",
-          "created_at": "Wed, 2 Dec 2026 20:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather",
-          "created_at": "Wed, 2 Dec 2026 19:50:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": -50.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "pelicans vs lakers",
-          "created_at": "Wed, 2 Dec 2026 19:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather today",
-          "created_at": "Wed, 2 Dec 2026 19:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "today weather",
-          "created_at": "Wed, 2 Dec 2026 19:00:00 -0800",
+          "text": "സ്വര്ണം",
+          "created_at": "Thu, 3 Dec 2026 20:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,26 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "santos fc vs botafogo standings",
-          "created_at": "Wed, 2 Dec 2026 18:50:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "united bank limited",
-          "created_at": "Wed, 2 Dec 2026 18:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "76ers vs nuggets",
-          "created_at": "Wed, 2 Dec 2026 18:00:00 -0800",
+          "text": "heat vs wizards",
+          "created_at": "Thu, 3 Dec 2026 19:20:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +35,64 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "top chef vip",
-          "created_at": "Wed, 2 Dec 2026 17:50:00 -0800",
+          "text": "nepal vs italy",
+          "created_at": "Thu, 3 Dec 2026 19:00:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مسيرة",
+          "created_at": "Thu, 3 Dec 2026 18:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "حمزة عبد الكريم",
+          "created_at": "Thu, 3 Dec 2026 17:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "delta",
+          "created_at": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "محمد منير",
+          "created_at": "Thu, 3 Dec 2026 16:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "فيلم جحيم العابرين",
+          "created_at": "Thu, 3 Dec 2026 15:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "tottenham vs fulham f.c. standings",
+          "created_at": "Thu, 3 Dec 2026 14:20:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
             "growth_percent": null
           }
         }

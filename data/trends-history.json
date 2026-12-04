@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-03T04:22:34.964636+00:00",
+  "updated_at": "2026-12-04T05:36:36.757150+00:00",
   "trends": {
-    "سفينة": {
+    "واتساب": {
       "volume": 500.0,
       "raw_volume": "500+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
     },
-    "iran": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "weather": {
-      "volume": 10000.0,
-      "raw_volume": "10000+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "pelicans vs lakers": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "weather today": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "today weather": {
+    "സ്വര്ണം": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
     },
-    "santos fc vs botafogo standings": {
-      "volume": 1000.0,
-      "raw_volume": "1000+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "united bank limited": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
-    },
-    "76ers vs nuggets": {
+    "heat vs wizards": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
     },
-    "top chef vip": {
+    "nepal vs italy": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "مسيرة": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "حمزة عبد الكريم": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-03T04:22:34.964636+00:00"
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "delta": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "محمد منير": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "فيلم جحيم العابرين": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
+    },
+    "tottenham vs fulham f.c. standings": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-12-04T05:36:36.757150+00:00"
     }
   }
 }
