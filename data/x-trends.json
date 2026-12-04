@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:36:36.757150+00:00",
+  "updated_at": "2026-12-04T14:05:54.976127+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "واتساب",
-          "created_at": "Thu, 3 Dec 2026 21:00:00 -0800",
+          "text": "نادي الاتحاد",
+          "created_at": "Fri, 4 Dec 2026 05:20:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "സ്വര്ണം",
-          "created_at": "Thu, 3 Dec 2026 20:30:00 -0800",
+          "text": "روبوت",
+          "created_at": "Fri, 4 Dec 2026 05:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "heat vs wizards",
-          "created_at": "Thu, 3 Dec 2026 19:20:00 -0800",
+          "text": "الشحانية ضد الغرافة",
+          "created_at": "Fri, 4 Dec 2026 05:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,26 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "nepal vs italy",
-          "created_at": "Thu, 3 Dec 2026 19:00:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مسيرة",
-          "created_at": "Thu, 3 Dec 2026 18:50:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حمزة عبد الكريم",
-          "created_at": "Thu, 3 Dec 2026 17:00:00 -0800",
+          "text": "forex factory",
+          "created_at": "Fri, 4 Dec 2026 05:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,8 +44,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "delta",
-          "created_at": "Thu, 3 Dec 2026 16:40:00 -0800",
+          "text": "رجوة الحسين",
+          "created_at": "Fri, 4 Dec 2026 04:30:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "al-khaleej vs al-ittihad",
+          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "neom vs al kholood",
+          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "lhuan-dre pretorius",
+          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "dune",
+          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,28 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد منير",
-          "created_at": "Thu, 3 Dec 2026 16:00:00 -0800",
+          "text": "الخليج ضد الاتحاد",
+          "created_at": "Fri, 4 Dec 2026 04:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فيلم جحيم العابرين",
-          "created_at": "Thu, 3 Dec 2026 15:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "tottenham vs fulham f.c. standings",
-          "created_at": "Thu, 3 Dec 2026 14:20:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
+            "search_volume": "20000+",
             "growth_percent": null
           }
         }
