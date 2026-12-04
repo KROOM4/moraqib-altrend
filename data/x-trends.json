@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:05:54.976127+00:00",
+  "updated_at": "2026-12-04T22:01:50.712437+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي الاتحاد",
-          "created_at": "Fri, 4 Dec 2026 05:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "روبوت",
-          "created_at": "Fri, 4 Dec 2026 05:20:00 -0800",
+          "text": "sporting vs marítimo",
+          "created_at": "Fri, 4 Dec 2026 13:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,8 +17,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الشحانية ضد الغرافة",
-          "created_at": "Fri, 4 Dec 2026 05:10:00 -0800",
+          "text": "كورونا",
+          "created_at": "Fri, 4 Dec 2026 13:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مولودية الجزائر ضد الزمالك",
+          "created_at": "Fri, 4 Dec 2026 12:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "filgoal",
+          "created_at": "Fri, 4 Dec 2026 12:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "btc",
+          "created_at": "Fri, 4 Dec 2026 12:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,17 +53,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "forex factory",
-          "created_at": "Fri, 4 Dec 2026 05:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "رجوة الحسين",
-          "created_at": "Fri, 4 Dec 2026 04:30:00 -0800",
+          "text": "sheffield united vs west ham",
+          "created_at": "Fri, 4 Dec 2026 11:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -53,8 +62,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-khaleej vs al-ittihad",
-          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
+          "text": "al-nassr vs al-qadsiah fc standings",
+          "created_at": "Fri, 4 Dec 2026 11:40:00 -0800",
           "metrics": {
             "search_volume": "2000+",
             "growth_percent": null
@@ -62,37 +71,28 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "neom vs al kholood",
-          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
+          "text": "ألافيس ضد إسبانيول",
+          "created_at": "Fri, 4 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "alavés vs espanyol",
+          "created_at": "Fri, 4 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "بولونيا ضد روما",
+          "created_at": "Fri, 4 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "lhuan-dre pretorius",
-          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "dune",
-          "created_at": "Fri, 4 Dec 2026 04:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الخليج ضد الاتحاد",
-          "created_at": "Fri, 4 Dec 2026 04:10:00 -0800",
-          "metrics": {
-            "search_volume": "20000+",
             "growth_percent": null
           }
         }
