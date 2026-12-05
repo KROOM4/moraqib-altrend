@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:39:54.360978+00:00",
+  "updated_at": "2026-12-05T20:56:48.988566+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,71 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-fayha vs al fateh",
-          "created_at": "Sat, 5 Dec 2026 04:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تأشيرة",
-          "created_at": "Sat, 5 Dec 2026 04:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "chelsea vs liverpool",
-          "created_at": "Sat, 5 Dec 2026 03:50:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تشيلسي ضد ليفربول",
-          "created_at": "Sat, 5 Dec 2026 03:50:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صاروخ",
-          "created_at": "Sat, 5 Dec 2026 02:20:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ليلى أحمد زاهر",
-          "created_at": "Sat, 5 Dec 2026 02:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منتخب مصر لكرة القدم",
-          "created_at": "Sat, 5 Dec 2026 01:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "dar-e-nijaat",
-          "created_at": "Sat, 5 Dec 2026 01:20:00 -0800",
+          "text": "barca",
+          "created_at": "Sat, 5 Dec 2026 12:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -80,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "pak u19 vs eng u19",
-          "created_at": "Sat, 5 Dec 2026 00:40:00 -0800",
+          "text": "نابولي ضد ليتشي",
+          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +26,73 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "دفاع مدني",
-          "created_at": "Sat, 5 Dec 2026 00:40:00 -0800",
+          "text": "الهلال السوداني",
+          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "yemen saudi arabia",
+          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "nidal hasan",
+          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "napoli vs lecce",
+          "created_at": "Sat, 5 Dec 2026 11:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "brentford vs man city",
+          "created_at": "Sat, 5 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "برينتفورد ضد مان سيتي",
+          "created_at": "Sat, 5 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "barcelona vs celta",
+          "created_at": "Sat, 5 Dec 2026 11:20:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "برشلونة ضد سلتا فيغو",
+          "created_at": "Sat, 5 Dec 2026 11:10:00 -0800",
+          "metrics": {
+            "search_volume": "20000+",
             "growth_percent": null
           }
         }
