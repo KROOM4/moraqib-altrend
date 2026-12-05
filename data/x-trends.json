@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:39:59.911509+00:00",
+  "updated_at": "2026-12-05T12:39:54.360978+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sheffield united vs west ham standings",
-          "created_at": "Fri, 4 Dec 2026 19:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مضيق هرمز",
-          "created_at": "Fri, 4 Dec 2026 19:00:00 -0800",
+          "text": "al-fayha vs al fateh",
+          "created_at": "Sat, 5 Dec 2026 04:20:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,17 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "موت",
-          "created_at": "Fri, 4 Dec 2026 18:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الراجحي",
-          "created_at": "Fri, 4 Dec 2026 18:50:00 -0800",
+          "text": "تأشيرة",
+          "created_at": "Sat, 5 Dec 2026 04:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,8 +26,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "القوات المسلحة اليمنية",
-          "created_at": "Fri, 4 Dec 2026 18:10:00 -0800",
+          "text": "chelsea vs liverpool",
+          "created_at": "Sat, 5 Dec 2026 03:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "تشيلسي ضد ليفربول",
+          "created_at": "Sat, 5 Dec 2026 03:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "صاروخ",
+          "created_at": "Sat, 5 Dec 2026 02:20:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ليلى أحمد زاهر",
+          "created_at": "Sat, 5 Dec 2026 02:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "منتخب مصر لكرة القدم",
+          "created_at": "Sat, 5 Dec 2026 01:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "dar-e-nijaat",
+          "created_at": "Sat, 5 Dec 2026 01:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,8 +80,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "hawks vs 76ers",
-          "created_at": "Fri, 4 Dec 2026 17:50:00 -0800",
+          "text": "pak u19 vs eng u19",
+          "created_at": "Sat, 5 Dec 2026 00:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,37 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صحيفة عكاظ",
-          "created_at": "Fri, 4 Dec 2026 17:40:00 -0800",
+          "text": "دفاع مدني",
+          "created_at": "Sat, 5 Dec 2026 00:40:00 -0800",
           "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "test",
-          "created_at": "Fri, 4 Dec 2026 16:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مادلين طبر",
-          "created_at": "Fri, 4 Dec 2026 15:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "احمد عز",
-          "created_at": "Fri, 4 Dec 2026 14:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         }
