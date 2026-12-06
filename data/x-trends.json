@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:24:10.713051+00:00",
+  "updated_at": "2026-12-06T10:56:29.050947+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,44 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "موعد اذان المغرب",
-          "created_at": "Sat, 5 Dec 2026 18:00:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "اصاله نصري",
-          "created_at": "Sat, 5 Dec 2026 17:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "new england vs columbus",
-          "created_at": "Sat, 5 Dec 2026 17:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "test",
-          "created_at": "Sat, 5 Dec 2026 16:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "علي الزيدي",
-          "created_at": "Sat, 5 Dec 2026 15:00:00 -0800",
+          "text": "فهد المفرج",
+          "created_at": "Sun, 6 Dec 2026 02:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حافز",
-          "created_at": "Sat, 5 Dec 2026 14:30:00 -0800",
+          "text": "fraud",
+          "created_at": "Sun, 6 Dec 2026 02:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,17 +26,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "fc barcelona vs rc celta de vigo standings",
-          "created_at": "Sat, 5 Dec 2026 14:20:00 -0800",
+          "text": "قانون الجنسية الكويتية",
+          "created_at": "Sun, 6 Dec 2026 02:10:00 -0800",
           "metrics": {
-            "search_volume": "5000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "israel adesanya",
-          "created_at": "Sat, 5 Dec 2026 13:10:00 -0800",
+          "text": "الدفاع المدني السعودي",
+          "created_at": "Sun, 6 Dec 2026 02:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,8 +44,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مسلسل عالم افتراضي",
-          "created_at": "Sat, 5 Dec 2026 13:10:00 -0800",
+          "text": "वृंदा दिनेश",
+          "created_at": "Sun, 6 Dec 2026 01:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,10 +53,46 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مانشستر سيتي",
-          "created_at": "Sat, 5 Dec 2026 12:40:00 -0800",
+          "text": "سورة",
+          "created_at": "Sun, 6 Dec 2026 00:40:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "riyadh saudi arabia",
+          "created_at": "Sun, 6 Dec 2026 00:30:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "persebaya vs persib bandung",
+          "created_at": "Sun, 6 Dec 2026 00:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "salman khan",
+          "created_at": "Sun, 6 Dec 2026 00:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نادي الاتحاد",
+          "created_at": "Sat, 5 Dec 2026 23:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
