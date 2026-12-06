@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:56:48.988566+00:00",
+  "updated_at": "2026-12-06T02:24:10.713051+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "barca",
-          "created_at": "Sat, 5 Dec 2026 12:30:00 -0800",
+          "text": "موعد اذان المغرب",
+          "created_at": "Sat, 5 Dec 2026 18:00:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "5000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نابولي ضد ليتشي",
-          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
+          "text": "اصاله نصري",
+          "created_at": "Sat, 5 Dec 2026 17:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الهلال السوداني",
-          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "yemen saudi arabia",
-          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
+          "text": "new england vs columbus",
+          "created_at": "Sat, 5 Dec 2026 17:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,17 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "nidal hasan",
-          "created_at": "Sat, 5 Dec 2026 12:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "napoli vs lecce",
-          "created_at": "Sat, 5 Dec 2026 11:40:00 -0800",
+          "text": "test",
+          "created_at": "Sat, 5 Dec 2026 16:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,37 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "brentford vs man city",
-          "created_at": "Sat, 5 Dec 2026 11:30:00 -0800",
+          "text": "علي الزيدي",
+          "created_at": "Sat, 5 Dec 2026 15:00:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "برينتفورد ضد مان سيتي",
-          "created_at": "Sat, 5 Dec 2026 11:30:00 -0800",
+          "text": "حافز",
+          "created_at": "Sat, 5 Dec 2026 14:30:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "barcelona vs celta",
-          "created_at": "Sat, 5 Dec 2026 11:20:00 -0800",
+          "text": "fc barcelona vs rc celta de vigo standings",
+          "created_at": "Sat, 5 Dec 2026 14:20:00 -0800",
           "metrics": {
-            "search_volume": "10000+",
+            "search_volume": "5000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "برشلونة ضد سلتا فيغو",
-          "created_at": "Sat, 5 Dec 2026 11:10:00 -0800",
+          "text": "israel adesanya",
+          "created_at": "Sat, 5 Dec 2026 13:10:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مسلسل عالم افتراضي",
+          "created_at": "Sat, 5 Dec 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مانشستر سيتي",
+          "created_at": "Sat, 5 Dec 2026 12:40:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
             "growth_percent": null
           }
         }
