@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-06T10:56:29.050947+00:00",
+  "updated_at": "2026-12-06T19:21:04.521162+00:00",
   "trends": {
-    "فهد المفرج": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
+    "atlético vs betis": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
     },
-    "fraud": {
+    "أتلتيكو مدريد ضد ريال بتيس": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
     },
-    "قانون الجنسية الكويتية": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
-    },
-    "الدفاع المدني السعودي": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
-    },
-    "वृंदा दिनेश": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
-    },
-    "سورة": {
+    "milan vs parma": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
     },
-    "riyadh saudi arabia": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
+    "ميلان ضد بارما": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
     },
-    "persebaya vs persib bandung": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
-    },
-    "salman khan": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
-    },
-    "نادي الاتحاد": {
+    "tottenham vs arsenal f.c. standings": {
       "volume": 2000.0,
       "raw_volume": "2000+",
-      "updated_at": "2026-12-06T10:56:29.050947+00:00"
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
+    },
+    "ترتيبات طرابزون سبور – corum fk": {
+      "volume": 10000.0,
+      "raw_volume": "10000+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
+    },
+    "بيراميدز": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
+    },
+    "schalke vs borussia dortmund standings": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
+    },
+    "getafe vs valencia": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
+    },
+    "athletic bilbao vs real madrid standings": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-12-06T19:21:04.521162+00:00"
     }
   }
 }
