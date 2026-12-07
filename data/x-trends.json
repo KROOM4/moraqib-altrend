@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:21:04.521162+00:00",
+  "updated_at": "2026-12-07T01:29:49.518002+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,10 +8,55 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "atlético vs betis",
-          "created_at": "Sun, 6 Dec 2026 11:10:00 -0800",
+          "text": "فلم العيون الساهره",
+          "created_at": "Sun, 6 Dec 2026 14:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "atlético madrid vs real betis standings",
+          "created_at": "Sun, 6 Dec 2026 14:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أولمبيك مارسيليا ضد نيس",
+          "created_at": "Sun, 6 Dec 2026 13:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "فيروس كورونا",
+          "created_at": "Sun, 6 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "وفاة محمد منير",
+          "created_at": "Sun, 6 Dec 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "grêmio vs palmeiras",
+          "created_at": "Sun, 6 Dec 2026 11:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
@@ -20,8 +65,17 @@
           "text": "أتلتيكو مدريد ضد ريال بتيس",
           "created_at": "Sun, 6 Dec 2026 11:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
+            "search_volume": "10000+",
+            "growth_percent": 4900.0
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "atlético vs betis",
+          "created_at": "Sun, 6 Dec 2026 11:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": 1900.0
           }
         },
         {
@@ -29,8 +83,8 @@
           "text": "milan vs parma",
           "created_at": "Sun, 6 Dec 2026 11:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
+            "search_volume": "1000+",
+            "growth_percent": 400.0
           }
         },
         {
@@ -38,62 +92,8 @@
           "text": "ميلان ضد بارما",
           "created_at": "Sun, 6 Dec 2026 11:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "tottenham vs arsenal f.c. standings",
-          "created_at": "Sun, 6 Dec 2026 10:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيبات طرابزون سبور – corum fk",
-          "created_at": "Sun, 6 Dec 2026 10:10:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بيراميدز",
-          "created_at": "Sun, 6 Dec 2026 10:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "schalke vs borussia dortmund standings",
-          "created_at": "Sun, 6 Dec 2026 09:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "getafe vs valencia",
-          "created_at": "Sun, 6 Dec 2026 09:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "athletic bilbao vs real madrid standings",
-          "created_at": "Sun, 6 Dec 2026 09:30:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
+            "search_volume": "1000+",
+            "growth_percent": 400.0
           }
         }
       ]
