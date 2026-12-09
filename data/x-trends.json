@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:12:54.783361+00:00",
+  "updated_at": "2026-12-09T22:32:21.479304+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هنادى مهنا",
-          "created_at": "Tue, 8 Dec 2026 22:00:00 -0800",
+          "text": "borussia dortmund vs inter milan standings",
+          "created_at": "Wed, 9 Dec 2026 14:20:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مجلس الشيوخ",
-          "created_at": "Tue, 8 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "meed",
-          "created_at": "Tue, 8 Dec 2026 21:10:00 -0800",
+          "text": "rayo vs athletic",
+          "created_at": "Wed, 9 Dec 2026 14:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "box office",
-          "created_at": "Tue, 8 Dec 2026 21:00:00 -0800",
+          "text": "pepê",
+          "created_at": "Wed, 9 Dec 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,44 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "uganda vs jersey",
-          "created_at": "Tue, 8 Dec 2026 21:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "grizzlies vs spurs",
-          "created_at": "Tue, 8 Dec 2026 20:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد عبده",
-          "created_at": "Tue, 8 Dec 2026 20:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "canada vs italy",
-          "created_at": "Tue, 8 Dec 2026 19:30:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كرة القدم",
-          "created_at": "Tue, 8 Dec 2026 19:30:00 -0800",
+          "text": "درجة الحرارة في تبوك",
+          "created_at": "Wed, 9 Dec 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,10 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "আবহাওয়া",
-          "created_at": "Tue, 8 Dec 2026 19:30:00 -0800",
+          "text": "ترتيب ابطال اوروبا",
+          "created_at": "Wed, 9 Dec 2026 13:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "fenerbahçe",
+          "created_at": "Wed, 9 Dec 2026 13:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "next",
+          "created_at": "Wed, 9 Dec 2026 13:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "lens vs bodø/glimt",
+          "created_at": "Wed, 9 Dec 2026 13:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "حساب المواطن",
+          "created_at": "Wed, 9 Dec 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رايو فاليكانو ضد أتلتيك بيلباو",
+          "created_at": "Wed, 9 Dec 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
