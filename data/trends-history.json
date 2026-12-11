@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-10T10:51:52.332783+00:00",
+  "updated_at": "2026-12-11T04:27:59.922260+00:00",
   "trends": {
-    "وزارة التعليم": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "وزارة الصحة": {
-      "volume": 1000.0,
-      "raw_volume": "1000+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "سعر الدولار اليوم": {
-      "volume": 1000.0,
-      "raw_volume": "1000+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "طقس": {
-      "volume": 20000.0,
-      "raw_volume": "20000+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "طقس العرب": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "australia national cricket team vs new zealand national cricket team": {
-      "volume": 2000.0,
-      "raw_volume": "2000+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "هجوم": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "تأشيرة": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
-    },
-    "جنسن هوانغ": {
+    "mitchell starc": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
     },
-    "ജോജു ജോര്ജ്": {
+    "المنطقة الشرقية": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-10T10:51:52.332783+00:00"
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "henry nicholls": {
+      "volume": 5000.0,
+      "raw_volume": "5000+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "nba": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "صحة": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "درجة حرارة": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "afc bournemouth vs viktoria plzeň standings": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "benfica vs ofi crete f.c. standings": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "bioshock": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
+    },
+    "real sociedad vs torreense standings": {
+      "volume": 1000.0,
+      "raw_volume": "1000+",
+      "updated_at": "2026-12-11T04:27:59.922260+00:00"
     }
   }
 }
