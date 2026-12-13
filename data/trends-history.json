@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-13T03:20:26.972645+00:00",
+  "updated_at": "2026-12-13T18:31:54.060216+00:00",
   "trends": {
-    "italy national cricket team vs united arab emirates national cricket team match scorecard": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "بي بي سي عربي": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "will o'rourke": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "ind vs sl": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "إيفان توني": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "76ers vs magic": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "cavaliers vs warriors": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
-    },
-    "ufc": {
+    "كريستال بالاس ضد مان يونايتد": {
       "volume": 500.0,
       "raw_volume": "500+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
     },
-    "أليس هوانغ": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    "palace vs man utd": {
+      "volume": 1000.0,
+      "raw_volume": "1000+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
     },
-    "تعز": {
+    "pakistan women's national cricket team vs west indies women": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "real sociedad vs getafe": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "parma vs fiorentina": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "مسلسلات": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "ريال سوسيداد ضد خيتافي": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "طائرة": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "shimron hetmyer": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
+    },
+    "السوبر السعودي": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-13T18:31:54.060216+00:00"
     }
   }
 }
