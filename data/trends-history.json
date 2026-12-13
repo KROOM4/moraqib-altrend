@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-12T11:32:00.025324+00:00",
+  "updated_at": "2026-12-13T03:20:26.972645+00:00",
   "trends": {
-    "سعر الصرف": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "passport": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "bbl": {
+    "italy national cricket team vs united arab emirates national cricket team match scorecard": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "بي بي سي عربي": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
     },
     "will o'rourke": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
     },
-    "إثيوبيا": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "إثيل كاترهام": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "nepal a vs bhutan": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "حانوكا": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
-    },
-    "كسوف الشمس الكلي": {
+    "ind vs sl": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
     },
-    "steve smith": {
+    "إيفان توني": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-12T11:32:00.025324+00:00"
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "76ers vs magic": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "cavaliers vs warriors": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "ufc": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "أليس هوانغ": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
+    },
+    "تعز": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-13T03:20:26.972645+00:00"
     }
   }
 }

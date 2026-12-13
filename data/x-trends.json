@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:32:00.025324+00:00",
+  "updated_at": "2026-12-13T03:20:26.972645+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سعر الصرف",
-          "created_at": "Sat, 12 Dec 2026 03:00:00 -0800",
+          "text": "italy national cricket team vs united arab emirates national cricket team match scorecard",
+          "created_at": "Sat, 12 Dec 2026 19:10:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "passport",
-          "created_at": "Sat, 12 Dec 2026 03:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bbl",
-          "created_at": "Sat, 12 Dec 2026 01:50:00 -0800",
+          "text": "بي بي سي عربي",
+          "created_at": "Sat, 12 Dec 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -36,52 +27,16 @@
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
           "text": "will o'rourke",
-          "created_at": "Sat, 12 Dec 2026 01:50:00 -0800",
+          "created_at": "Sat, 12 Dec 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": null
+            "growth_percent": 0.0
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إثيوبيا",
-          "created_at": "Sat, 12 Dec 2026 01:40:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إثيل كاترهام",
-          "created_at": "Sat, 12 Dec 2026 01:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "nepal a vs bhutan",
-          "created_at": "Sat, 12 Dec 2026 01:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حانوكا",
-          "created_at": "Sat, 12 Dec 2026 00:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كسوف الشمس الكلي",
-          "created_at": "Sat, 12 Dec 2026 00:40:00 -0800",
+          "text": "ind vs sl",
+          "created_at": "Sat, 12 Dec 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,8 +44,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "steve smith",
-          "created_at": "Sat, 12 Dec 2026 00:40:00 -0800",
+          "text": "إيفان توني",
+          "created_at": "Sat, 12 Dec 2026 19:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "76ers vs magic",
+          "created_at": "Sat, 12 Dec 2026 18:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "cavaliers vs warriors",
+          "created_at": "Sat, 12 Dec 2026 18:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ufc",
+          "created_at": "Sat, 12 Dec 2026 18:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أليس هوانغ",
+          "created_at": "Sat, 12 Dec 2026 18:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "تعز",
+          "created_at": "Sat, 12 Dec 2026 16:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
