@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:19:03.991237+00:00",
+  "updated_at": "2026-12-15T05:43:21.682435+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,26 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إيران",
-          "created_at": "Mon, 14 Dec 2026 00:10:00 -0800",
+          "text": "lakers vs pelicans",
+          "created_at": "Mon, 14 Dec 2026 20:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ريما حسن",
+          "created_at": "Mon, 14 Dec 2026 20:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sri lanka vs australia",
+          "created_at": "Mon, 14 Dec 2026 20:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -17,17 +35,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وزير الدفاع السعودي",
-          "created_at": "Mon, 14 Dec 2026 00:00:00 -0800",
+          "text": "مقرن بن عبد العزيز آل سعود",
+          "created_at": "Mon, 14 Dec 2026 19:50:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "النيابة العامة",
-          "created_at": "Mon, 14 Dec 2026 00:00:00 -0800",
+          "text": "سبق",
+          "created_at": "Mon, 14 Dec 2026 19:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "honor",
+          "created_at": "Mon, 14 Dec 2026 19:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,26 +62,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قاعدة علي السالم الجوية",
-          "created_at": "Sun, 13 Dec 2026 23:20:00 -0800",
+          "text": "saudi news",
+          "created_at": "Mon, 14 Dec 2026 19:20:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "whatsapp outage",
-          "created_at": "Sun, 13 Dec 2026 23:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عطل واتساب",
-          "created_at": "Sun, 13 Dec 2026 22:40:00 -0800",
+          "text": "uae vs kuwait",
+          "created_at": "Mon, 14 Dec 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -62,35 +80,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "خليج",
-          "created_at": "Sun, 13 Dec 2026 21:40:00 -0800",
+          "text": "new zealand vs bangladesh",
+          "created_at": "Mon, 14 Dec 2026 19:10:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "2000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "yair lapid",
-          "created_at": "Sun, 13 Dec 2026 21:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "മലയാള മനോരമ",
-          "created_at": "Sun, 13 Dec 2026 21:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "fast",
-          "created_at": "Sun, 13 Dec 2026 20:30:00 -0800",
+          "text": "grizzlies vs warriors",
+          "created_at": "Mon, 14 Dec 2026 19:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
