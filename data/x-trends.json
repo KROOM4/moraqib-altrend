@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:54:25.299830+00:00",
+  "updated_at": "2026-12-16T21:48:30.476883+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "gurnoor brar",
-          "created_at": "Wed, 16 Dec 2026 04:30:00 -0800",
+          "text": "منصة أحكام الصكوك",
+          "created_at": "Wed, 16 Dec 2026 13:30:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "kl rahul",
-          "created_at": "Wed, 16 Dec 2026 04:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاکستان",
-          "created_at": "Wed, 16 Dec 2026 04:10:00 -0800",
+          "text": "atlético madrid",
+          "created_at": "Wed, 16 Dec 2026 13:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "tnt katropa vs road warriors",
-          "created_at": "Wed, 16 Dec 2026 04:00:00 -0800",
+          "text": "rayo majadahonda vs osasuna",
+          "created_at": "Wed, 16 Dec 2026 13:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ravindra jadeja",
-          "created_at": "Wed, 16 Dec 2026 03:00:00 -0800",
+          "text": "roma vs real madrid",
+          "created_at": "Wed, 16 Dec 2026 12:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,8 +44,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "برد",
-          "created_at": "Wed, 16 Dec 2026 02:30:00 -0800",
+          "text": "نابولي ضد فيورنتينا",
+          "created_at": "Wed, 16 Dec 2026 12:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "inter vs arsenal",
+          "created_at": "Wed, 16 Dec 2026 12:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "napoli vs fiorentina",
+          "created_at": "Wed, 16 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -62,17 +71,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ishan kishan",
-          "created_at": "Wed, 16 Dec 2026 02:30:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هيفاء وهبي",
-          "created_at": "Wed, 16 Dec 2026 02:20:00 -0800",
+          "text": "bayern vs barcelona",
+          "created_at": "Wed, 16 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -80,8 +80,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "معاذ الكساسبة",
-          "created_at": "Wed, 16 Dec 2026 02:20:00 -0800",
+          "text": "am naik l&t",
+          "created_at": "Wed, 16 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,10 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "india national cricket team vs sri lanka national cricket team",
-          "created_at": "Wed, 16 Dec 2026 02:10:00 -0800",
+          "text": "arosa vs atlético",
+          "created_at": "Wed, 16 Dec 2026 11:50:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
