@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:51:30.609917+00:00",
+  "updated_at": "2026-12-17T20:37:05.752390+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هطول",
-          "created_at": "Thu, 17 Dec 2026 07:40:00 -0800",
+          "text": "real ávila cf – real madrid",
+          "created_at": "Thu, 17 Dec 2026 12:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ajax vs getafe",
+          "created_at": "Thu, 17 Dec 2026 12:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,62 +26,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "donald trump",
-          "created_at": "Thu, 17 Dec 2026 07:40:00 -0800",
+          "text": "كأس الملك",
+          "created_at": "Thu, 17 Dec 2026 12:10:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مهنة",
-          "created_at": "Thu, 17 Dec 2026 07:30:00 -0800",
+          "text": "باناثينايكوس ضد برايتون",
+          "created_at": "Thu, 17 Dec 2026 11:50:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ollie robinson",
-          "created_at": "Thu, 17 Dec 2026 07:30:00 -0800",
+          "text": "فليتوود تاون ضد إيفرتون",
+          "created_at": "Thu, 17 Dec 2026 11:40:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bengaluru vs east bengal",
-          "created_at": "Thu, 17 Dec 2026 07:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-hilal vs abha",
-          "created_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الجنيه البنفسجي",
-          "created_at": "Thu, 17 Dec 2026 07:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "السنغال",
-          "created_at": "Thu, 17 Dec 2026 07:10:00 -0800",
+          "text": "غرناطة ضد أتلتيك بيلباو",
+          "created_at": "Thu, 17 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,19 +62,37 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ماتياس يايسله",
-          "created_at": "Thu, 17 Dec 2026 06:50:00 -0800",
+          "text": "crvena zvezda vs trabzonspor",
+          "created_at": "Thu, 17 Dec 2026 11:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد سيماكان",
-          "created_at": "Thu, 17 Dec 2026 06:40:00 -0800",
+          "text": "panathinaikos vs brighton",
+          "created_at": "Thu, 17 Dec 2026 11:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أياكس ضد خيتافي",
+          "created_at": "Thu, 17 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "fleetwood vs everton",
+          "created_at": "Thu, 17 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
