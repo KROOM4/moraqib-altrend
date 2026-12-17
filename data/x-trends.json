@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:30:26.470564+00:00",
+  "updated_at": "2026-12-17T08:55:57.182372+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,62 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترامب والسيسي",
-          "created_at": "Wed, 16 Dec 2026 17:30:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "new zealand vs australia",
-          "created_at": "Wed, 16 Dec 2026 16:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "لامين يامال",
-          "created_at": "Wed, 16 Dec 2026 15:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سله",
-          "created_at": "Wed, 16 Dec 2026 15:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وارن بافيت",
-          "created_at": "Wed, 16 Dec 2026 14:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "توب شيف vip",
-          "created_at": "Wed, 16 Dec 2026 14:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جازان",
-          "created_at": "Wed, 16 Dec 2026 14:30:00 -0800",
+          "text": "india national cricket team vs sri lanka national cricket team",
+          "created_at": "Thu, 17 Dec 2026 00:40:00 -0800",
           "metrics": {
             "search_volume": "20000+",
             "growth_percent": null
@@ -71,8 +17,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "دين هويسين",
-          "created_at": "Wed, 16 Dec 2026 14:30:00 -0800",
+          "text": "england vs south africa",
+          "created_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sonny baker",
+          "created_at": "Wed, 16 Dec 2026 23:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جنيه مصري",
+          "created_at": "Wed, 16 Dec 2026 23:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -80,8 +44,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منجم",
-          "created_at": "Wed, 16 Dec 2026 14:00:00 -0800",
+          "text": "يائير غولان",
+          "created_at": "Wed, 16 Dec 2026 22:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,10 +53,46 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مسلسل عنبر الموت",
-          "created_at": "Wed, 16 Dec 2026 13:50:00 -0800",
+          "text": "أشرف عبد الباقي",
+          "created_at": "Wed, 16 Dec 2026 22:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طيران مدني",
+          "created_at": "Wed, 16 Dec 2026 22:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "debt-to-gdp ratio",
+          "created_at": "Wed, 16 Dec 2026 21:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sheikh hasina",
+          "created_at": "Wed, 16 Dec 2026 21:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "united arab emirates",
+          "created_at": "Wed, 16 Dec 2026 21:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
