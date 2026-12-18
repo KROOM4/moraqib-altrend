@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:38:41.462849+00:00",
+  "updated_at": "2026-12-18T16:56:38.869800+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كأس العالم",
-          "created_at": "Fri, 18 Dec 2026 03:00:00 -0800",
+          "text": "نادي التعاون",
+          "created_at": "Fri, 18 Dec 2026 08:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أنور قرقاش",
-          "created_at": "Fri, 18 Dec 2026 02:30:00 -0800",
+          "text": "الهلال السوداني",
+          "created_at": "Fri, 18 Dec 2026 08:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -26,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "roblox replay",
-          "created_at": "Fri, 18 Dec 2026 02:30:00 -0800",
+          "text": "كوكب",
+          "created_at": "Fri, 18 Dec 2026 08:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,8 +35,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "adelaide strikers vs melbourne stars",
-          "created_at": "Fri, 18 Dec 2026 02:20:00 -0800",
+          "text": "نائب أمير منطقة الرياض",
+          "created_at": "Fri, 18 Dec 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "العين ضد السد",
+          "created_at": "Fri, 18 Dec 2026 07:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نادي الخلود",
+          "created_at": "Fri, 18 Dec 2026 07:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,26 +62,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "رشاد العليمي",
-          "created_at": "Fri, 18 Dec 2026 01:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bangladesh women's national cricket team vs new zealand women's national cricket team",
-          "created_at": "Fri, 18 Dec 2026 01:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "হযরত শাহ্জালাল আন্তর্জাতিক বিমানবন্দর, ঢাকা",
-          "created_at": "Fri, 18 Dec 2026 01:20:00 -0800",
+          "text": "ilt20",
+          "created_at": "Fri, 18 Dec 2026 07:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,8 +71,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سهم",
-          "created_at": "Fri, 18 Dec 2026 01:10:00 -0800",
+          "text": "west indies women vs pakistan women's national cricket team",
+          "created_at": "Fri, 18 Dec 2026 07:30:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "روسيا",
+          "created_at": "Fri, 18 Dec 2026 07:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -80,19 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "മമിത ബൈജു",
-          "created_at": "Fri, 18 Dec 2026 00:30:00 -0800",
+          "text": "التعاون",
+          "created_at": "Fri, 18 Dec 2026 07:10:00 -0800",
           "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تعز",
-          "created_at": "Fri, 18 Dec 2026 00:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         }
