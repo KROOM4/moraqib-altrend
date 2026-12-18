@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:56:38.869800+00:00",
+  "updated_at": "2026-12-18T21:12:21.765480+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي التعاون",
-          "created_at": "Fri, 18 Dec 2026 08:30:00 -0800",
+          "text": "cuba",
+          "created_at": "Fri, 18 Dec 2026 12:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,44 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الهلال السوداني",
-          "created_at": "Fri, 18 Dec 2026 08:20:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كوكب",
-          "created_at": "Fri, 18 Dec 2026 08:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نائب أمير منطقة الرياض",
-          "created_at": "Fri, 18 Dec 2026 08:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "العين ضد السد",
-          "created_at": "Fri, 18 Dec 2026 07:50:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي الخلود",
-          "created_at": "Fri, 18 Dec 2026 07:50:00 -0800",
+          "text": "west brom vs sheffield united",
+          "created_at": "Fri, 18 Dec 2026 11:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,26 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ilt20",
-          "created_at": "Fri, 18 Dec 2026 07:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "west indies women vs pakistan women's national cricket team",
-          "created_at": "Fri, 18 Dec 2026 07:30:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "روسيا",
-          "created_at": "Fri, 18 Dec 2026 07:30:00 -0800",
+          "text": "serie a",
+          "created_at": "Fri, 18 Dec 2026 11:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +35,64 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "التعاون",
-          "created_at": "Fri, 18 Dec 2026 07:10:00 -0800",
+          "text": "جيهان الشماشرجي",
+          "created_at": "Fri, 18 Dec 2026 11:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "cm kamal yojana online registration",
+          "created_at": "Fri, 18 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "المضايا",
+          "created_at": "Fri, 18 Dec 2026 11:20:00 -0800",
           "metrics": {
             "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ميوز",
+          "created_at": "Fri, 18 Dec 2026 11:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "lecce vs inter",
+          "created_at": "Fri, 18 Dec 2026 11:00:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جورجينا رودريغيز",
+          "created_at": "Fri, 18 Dec 2026 11:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "البايرن ضد فيردر بريمين",
+          "created_at": "Fri, 18 Dec 2026 10:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
             "growth_percent": null
           }
         }
