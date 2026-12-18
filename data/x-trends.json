@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:32:19.057387+00:00",
+  "updated_at": "2026-12-18T11:38:41.462849+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وكالة الأنباء السعودية",
-          "created_at": "Thu, 17 Dec 2026 21:20:00 -0800",
+          "text": "كأس العالم",
+          "created_at": "Fri, 18 Dec 2026 03:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,26 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "riyadh",
-          "created_at": "Thu, 17 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "mitchell swepson",
-          "created_at": "Thu, 17 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "australia vs sri lanka",
-          "created_at": "Thu, 17 Dec 2026 20:30:00 -0800",
+          "text": "أنور قرقاش",
+          "created_at": "Fri, 18 Dec 2026 02:30:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -44,35 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "لانا نسيبة",
-          "created_at": "Thu, 17 Dec 2026 20:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جرف الصخر",
-          "created_at": "Thu, 17 Dec 2026 19:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كوبا",
-          "created_at": "Thu, 17 Dec 2026 19:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "المنطقة الشرقية",
-          "created_at": "Thu, 17 Dec 2026 19:20:00 -0800",
+          "text": "roblox replay",
+          "created_at": "Fri, 18 Dec 2026 02:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -80,8 +35,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "nepal vs namibia",
-          "created_at": "Thu, 17 Dec 2026 19:00:00 -0800",
+          "text": "adelaide strikers vs melbourne stars",
+          "created_at": "Fri, 18 Dec 2026 02:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رشاد العليمي",
+          "created_at": "Fri, 18 Dec 2026 01:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "bangladesh women's national cricket team vs new zealand women's national cricket team",
+          "created_at": "Fri, 18 Dec 2026 01:20:00 -0800",
           "metrics": {
             "search_volume": "2000+",
             "growth_percent": null
@@ -89,10 +62,37 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محطة توليد الكهرباء بجازان",
-          "created_at": "Thu, 17 Dec 2026 18:40:00 -0800",
+          "text": "হযরত শাহ্জালাল আন্তর্জাতিক বিমানবন্দর, ঢাকা",
+          "created_at": "Fri, 18 Dec 2026 01:20:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سهم",
+          "created_at": "Fri, 18 Dec 2026 01:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "മമിത ബൈജു",
+          "created_at": "Fri, 18 Dec 2026 00:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "تعز",
+          "created_at": "Fri, 18 Dec 2026 00:10:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
