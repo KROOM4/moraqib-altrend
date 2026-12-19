@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:56:23.074733+00:00",
+  "updated_at": "2026-12-19T19:51:52.336308+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,26 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "احكام",
-          "created_at": "Sat, 19 Dec 2026 07:30:00 -0800",
+          "text": "serie a",
+          "created_at": "Sat, 19 Dec 2026 11:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "برشلونة ضد ريال سوسيداد",
+          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "barcelona vs real sociedad",
+          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
           "metrics": {
             "search_volume": "5000+",
             "growth_percent": null
@@ -17,17 +35,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al qadsiah vs al-ahli",
-          "created_at": "Sat, 19 Dec 2026 07:30:00 -0800",
+          "text": "روما ضد يوفنتوس",
+          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "valencia vs espanyol",
-          "created_at": "Sat, 19 Dec 2026 07:30:00 -0800",
+          "text": "roma vs juventus",
+          "created_at": "Sat, 19 Dec 2026 11:00:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "النادي الإفريقي",
+          "created_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رابح صقر",
+          "created_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كريستوفر بونسو باه",
+          "created_at": "Sat, 19 Dec 2026 09:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,64 +80,19 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الجمعية الفلكية بجدة",
-          "created_at": "Sat, 19 Dec 2026 07:20:00 -0800",
+          "text": "صنعاء",
+          "created_at": "Sat, 19 Dec 2026 09:40:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كريسينسيو سامرفيل",
-          "created_at": "Sat, 19 Dec 2026 07:20:00 -0800",
+          "text": "منصة احكام طلبات التملك",
+          "created_at": "Sat, 19 Dec 2026 09:40:00 -0800",
           "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "leverkusen vs eintracht frankfurt",
-          "created_at": "Sat, 19 Dec 2026 07:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فالنسيا ضد إسبانيول",
-          "created_at": "Sat, 19 Dec 2026 06:40:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bournemouth vs coventry",
-          "created_at": "Sat, 19 Dec 2026 06:30:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "leeds vs fulham",
-          "created_at": "Sat, 19 Dec 2026 06:30:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بورنموث ضد كوفنتري سيتي",
-          "created_at": "Sat, 19 Dec 2026 06:30:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
