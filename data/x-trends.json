@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:51:52.336308+00:00",
+  "updated_at": "2026-12-19T23:08:12.192574+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "serie a",
-          "created_at": "Sat, 19 Dec 2026 11:20:00 -0800",
+          "text": "fc barcelona vs real sociedad standings",
+          "created_at": "Sat, 19 Dec 2026 14:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "2000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "برشلونة ضد ريال سوسيداد",
-          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "barcelona vs real sociedad",
-          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "روما ضد يوفنتوس",
-          "created_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+          "text": "as roma vs juventus fc standings",
+          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -44,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "roma vs juventus",
-          "created_at": "Sat, 19 Dec 2026 11:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "النادي الإفريقي",
-          "created_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+          "text": "كأس فرنسا",
+          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "رابح صقر",
-          "created_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+          "text": "gerard martín",
+          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,28 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كريستوفر بونسو باه",
-          "created_at": "Sat, 19 Dec 2026 09:50:00 -0800",
+          "text": "مسلسل عنبر الموت",
+          "created_at": "Sat, 19 Dec 2026 13:50:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صنعاء",
-          "created_at": "Sat, 19 Dec 2026 09:40:00 -0800",
+          "text": "french cup",
+          "created_at": "Sat, 19 Dec 2026 13:40:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منصة احكام طلبات التملك",
-          "created_at": "Sat, 19 Dec 2026 09:40:00 -0800",
+          "text": "rb leipzig vs borussia dortmund standings",
+          "created_at": "Sat, 19 Dec 2026 13:00:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "قرار البنك المركزي المصري اليوم",
+          "created_at": "Sat, 19 Dec 2026 12:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جيزان",
+          "created_at": "Sat, 19 Dec 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "saint-pierre milizac ضد بي اس جي",
+          "created_at": "Sat, 19 Dec 2026 11:50:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
             "growth_percent": null
           }
         }
