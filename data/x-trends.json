@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:53:31.279066+00:00",
+  "updated_at": "2026-12-20T19:22:31.064036+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "സൗദി അറേബ്യ",
-          "created_at": "Sun, 20 Dec 2026 06:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "celta vs atlético",
-          "created_at": "Sun, 20 Dec 2026 06:30:00 -0800",
+          "text": "ديبورتيفو ضد الريال",
+          "created_at": "Sun, 20 Dec 2026 11:10:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -26,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سلتا فيغو ضد أتلتيكو مدريد",
-          "created_at": "Sun, 20 Dec 2026 06:30:00 -0800",
+          "text": "deportivo vs real madrid",
+          "created_at": "Sun, 20 Dec 2026 11:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -35,17 +26,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فضاء",
-          "created_at": "Sun, 20 Dec 2026 06:10:00 -0800",
+          "text": "pakw vs wi-w",
+          "created_at": "Sun, 20 Dec 2026 11:00:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "man city vs hull city",
-          "created_at": "Sun, 20 Dec 2026 05:50:00 -0800",
+          "text": "pakistan vs west indies",
+          "created_at": "Sun, 20 Dec 2026 10:10:00 -0800",
           "metrics": {
             "search_volume": "5000+",
             "growth_percent": null
@@ -53,8 +44,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "برايتون ضد إيبسويتش تاون",
-          "created_at": "Sun, 20 Dec 2026 05:50:00 -0800",
+          "text": "finn allen",
+          "created_at": "Sun, 20 Dec 2026 10:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,8 +53,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وارن بافت",
-          "created_at": "Sun, 20 Dec 2026 05:50:00 -0800",
+          "text": "صندوق تنمية الموارد البشرية",
+          "created_at": "Sun, 20 Dec 2026 10:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -71,8 +62,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سندرلاند ضد كريستال بالاس",
-          "created_at": "Sun, 20 Dec 2026 05:40:00 -0800",
+          "text": "كأس الاتحاد الأفريقي",
+          "created_at": "Sun, 20 Dec 2026 09:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "rc celta de vigo vs atlético madrid",
+          "created_at": "Sun, 20 Dec 2026 09:40:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "andre fletcher",
+          "created_at": "Sun, 20 Dec 2026 09:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,19 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sunderland vs palace",
-          "created_at": "Sun, 20 Dec 2026 05:30:00 -0800",
+          "text": "خيتافي ضد ليفانتي",
+          "created_at": "Sun, 20 Dec 2026 09:40:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "odisha vs kerala blasters",
-          "created_at": "Sun, 20 Dec 2026 05:30:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
