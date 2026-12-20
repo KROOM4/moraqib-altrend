@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:58:32.364518+00:00",
+  "updated_at": "2026-12-20T08:18:27.511348+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,26 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الطقس تبوك",
-          "created_at": "Sat, 19 Dec 2026 16:50:00 -0800",
+          "text": "قنصلية",
+          "created_at": "Sat, 19 Dec 2026 23:40:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "شركة خزين للغاز",
+          "created_at": "Sat, 19 Dec 2026 23:00:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نسرين طافش",
+          "created_at": "Sat, 19 Dec 2026 23:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,26 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جدة",
-          "created_at": "Sat, 19 Dec 2026 16:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ميناء رأس عيسى",
-          "created_at": "Sat, 19 Dec 2026 15:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الضمان الاجتماعي",
-          "created_at": "Sat, 19 Dec 2026 15:30:00 -0800",
+          "text": "rt",
+          "created_at": "Sat, 19 Dec 2026 22:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -44,56 +44,56 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "fc barcelona vs real sociedad standings",
-          "created_at": "Sat, 19 Dec 2026 14:20:00 -0800",
+          "text": "الصلع",
+          "created_at": "Sat, 19 Dec 2026 21:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سلمان الفرج",
+          "created_at": "Sat, 19 Dec 2026 21:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "airspace",
+          "created_at": "Sat, 19 Dec 2026 21:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الكونغرس الأمريكي",
+          "created_at": "Sat, 19 Dec 2026 20:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "australia vs sri lanka",
+          "created_at": "Sat, 19 Dec 2026 20:40:00 -0800",
           "metrics": {
             "search_volume": "2000+",
-            "growth_percent": 0.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "as roma vs juventus fc standings",
-          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كأس فرنسا",
-          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "gerard martín",
-          "created_at": "Sat, 19 Dec 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مسلسل عنبر الموت",
-          "created_at": "Sat, 19 Dec 2026 13:50:00 -0800",
+          "text": "israel",
+          "created_at": "Sat, 19 Dec 2026 20:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": 100.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "french cup",
-          "created_at": "Sat, 19 Dec 2026 13:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 100.0
+            "growth_percent": null
           }
         }
       ]
