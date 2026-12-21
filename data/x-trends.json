@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:12:32.427920+00:00",
+  "updated_at": "2026-12-21T19:09:21.359952+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي بيراميدز",
-          "created_at": "Mon, 21 Dec 2026 01:00:00 -0800",
+          "text": "تدريب",
+          "created_at": "Mon, 21 Dec 2026 11:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,17 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "melbourne stars vs brisbane heat",
-          "created_at": "Mon, 21 Dec 2026 00:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عبد الله السدحان",
-          "created_at": "Mon, 21 Dec 2026 00:20:00 -0800",
+          "text": "مباراه اليوم",
+          "created_at": "Mon, 21 Dec 2026 11:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,53 +26,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "المنتصر بالله",
-          "created_at": "Mon, 21 Dec 2026 00:00:00 -0800",
+          "text": "ittihad",
+          "created_at": "Mon, 21 Dec 2026 10:40:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاکستان",
-          "created_at": "Sun, 20 Dec 2026 22:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حافز",
-          "created_at": "Sun, 20 Dec 2026 22:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "يسرائيل كاتس",
-          "created_at": "Sun, 20 Dec 2026 22:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نمو",
-          "created_at": "Sun, 20 Dec 2026 22:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاکستانی روپیہ",
-          "created_at": "Sun, 20 Dec 2026 22:00:00 -0800",
+          "text": "openai wedding",
+          "created_at": "Mon, 21 Dec 2026 10:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -89,10 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ميناء جازان",
-          "created_at": "Sun, 20 Dec 2026 21:40:00 -0800",
+          "text": "rio ave vs benfica",
+          "created_at": "Mon, 21 Dec 2026 10:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "صدام حفتر",
+          "created_at": "Mon, 21 Dec 2026 10:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كأس السوبر السعودي 2026",
+          "created_at": "Mon, 21 Dec 2026 09:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "trabzonspor vs kocaelispor",
+          "created_at": "Mon, 21 Dec 2026 08:30:00 -0800",
           "metrics": {
             "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "al-ittihad vs al-shabab",
+          "created_at": "Mon, 21 Dec 2026 08:20:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طرابزون سبور ضد كوجالي سبور",
+          "created_at": "Mon, 21 Dec 2026 08:20:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
             "growth_percent": null
           }
         }
