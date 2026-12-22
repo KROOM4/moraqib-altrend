@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:00:06.250965+00:00",
+  "updated_at": "2026-12-22T15:56:12.973635+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مدارس",
-          "created_at": "Mon, 21 Dec 2026 23:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أحمد الحميداوي",
-          "created_at": "Mon, 21 Dec 2026 23:10:00 -0800",
+          "text": "ذكاء",
+          "created_at": "Tue, 22 Dec 2026 07:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,8 +17,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "শেখ হাসিনা",
-          "created_at": "Mon, 21 Dec 2026 23:10:00 -0800",
+          "text": "yemen",
+          "created_at": "Tue, 22 Dec 2026 07:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طيران",
+          "created_at": "Tue, 22 Dec 2026 07:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,64 +35,64 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نمو",
-          "created_at": "Mon, 21 Dec 2026 22:10:00 -0800",
+          "text": "انجي بوستيكوجلو",
+          "created_at": "Tue, 22 Dec 2026 07:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كأس السوبر الإيطالي",
+          "created_at": "Tue, 22 Dec 2026 06:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "خوليان ألفاريز",
+          "created_at": "Tue, 22 Dec 2026 06:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "harmanpreet kaur",
+          "created_at": "Tue, 22 Dec 2026 06:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "shivam dube",
+          "created_at": "Tue, 22 Dec 2026 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "export",
+          "created_at": "Tue, 22 Dec 2026 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "abhishek sharma",
+          "created_at": "Tue, 22 Dec 2026 06:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "iran",
-          "created_at": "Mon, 21 Dec 2026 21:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نواف العقيدي",
-          "created_at": "Mon, 21 Dec 2026 21:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "دونالد ترمب",
-          "created_at": "Mon, 21 Dec 2026 21:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نور",
-          "created_at": "Mon, 21 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كريم بنزيما",
-          "created_at": "Mon, 21 Dec 2026 21:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فارس",
-          "created_at": "Mon, 21 Dec 2026 21:00:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
             "growth_percent": null
           }
         }
