@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-21T19:09:21.359952+00:00",
+  "updated_at": "2026-12-22T01:33:06.250212+00:00",
   "trends": {
-    "تدريب": {
+    "sri lanka national cricket team": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
     },
-    "مباراه اليوم": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
-    },
-    "ittihad": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
-    },
-    "openai wedding": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
-    },
-    "rio ave vs benfica": {
+    "athletic bilbao vs real betis standings": {
       "volume": 200.0,
       "raw_volume": "200+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
     },
-    "صدام حفتر": {
+    "نادي ضمك": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
+    },
+    "famalicão vs porto": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
+    },
+    "opus": {
       "volume": 100.0,
       "raw_volume": "100+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
     },
-    "كأس السوبر السعودي 2026": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
-    },
-    "trabzonspor vs kocaelispor": {
+    "أبشر": {
       "volume": 2000.0,
       "raw_volume": "2000+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
     },
-    "al-ittihad vs al-shabab": {
+    "athletic vs betis": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
+    },
+    "al-ittihad club vs al shabab fc standings": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
+    },
+    "أتلتيك بيلباو ضد ريال بتيس": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
+    },
+    "chelsea vs aston villa": {
       "volume": 10000.0,
       "raw_volume": "10000+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
-    },
-    "طرابزون سبور ضد كوجالي سبور": {
-      "volume": 5000.0,
-      "raw_volume": "5000+",
-      "updated_at": "2026-12-21T19:09:21.359952+00:00"
+      "updated_at": "2026-12-22T01:33:06.250212+00:00"
     }
   }
 }
