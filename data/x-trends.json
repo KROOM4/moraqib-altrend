@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:33:06.250212+00:00",
+  "updated_at": "2026-12-22T08:00:06.250965+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sri lanka national cricket team",
-          "created_at": "Mon, 21 Dec 2026 17:00:00 -0800",
+          "text": "مدارس",
+          "created_at": "Mon, 21 Dec 2026 23:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أحمد الحميداوي",
+          "created_at": "Mon, 21 Dec 2026 23:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "athletic bilbao vs real betis standings",
-          "created_at": "Mon, 21 Dec 2026 14:30:00 -0800",
+          "text": "শেখ হাসিনা",
+          "created_at": "Mon, 21 Dec 2026 23:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,8 +35,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي ضمك",
-          "created_at": "Mon, 21 Dec 2026 13:20:00 -0800",
+          "text": "نمو",
+          "created_at": "Mon, 21 Dec 2026 22:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "iran",
+          "created_at": "Mon, 21 Dec 2026 21:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,17 +53,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "famalicão vs porto",
-          "created_at": "Mon, 21 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "opus",
-          "created_at": "Mon, 21 Dec 2026 12:10:00 -0800",
+          "text": "نواف العقيدي",
+          "created_at": "Mon, 21 Dec 2026 21:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,46 +62,37 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أبشر",
-          "created_at": "Mon, 21 Dec 2026 11:20:00 -0800",
+          "text": "دونالد ترمب",
+          "created_at": "Mon, 21 Dec 2026 21:20:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "athletic vs betis",
-          "created_at": "Mon, 21 Dec 2026 11:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-ittihad club vs al shabab fc standings",
-          "created_at": "Mon, 21 Dec 2026 11:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أتلتيك بيلباو ضد ريال بتيس",
-          "created_at": "Mon, 21 Dec 2026 11:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "chelsea vs aston villa",
-          "created_at": "Mon, 21 Dec 2026 11:10:00 -0800",
+          "text": "نور",
+          "created_at": "Mon, 21 Dec 2026 21:10:00 -0800",
           "metrics": {
             "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كريم بنزيما",
+          "created_at": "Mon, 21 Dec 2026 21:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "فارس",
+          "created_at": "Mon, 21 Dec 2026 21:00:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
