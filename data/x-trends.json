@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:42:08.696336+00:00",
+  "updated_at": "2026-12-23T21:37:39.560933+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كووورة",
-          "created_at": "Wed, 23 Dec 2026 08:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مطار الغردقة الدولي",
-          "created_at": "Wed, 23 Dec 2026 08:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كورة",
-          "created_at": "Wed, 23 Dec 2026 08:20:00 -0800",
+          "text": "الأميرة مشاعل ال سعود",
+          "created_at": "Wed, 23 Dec 2026 12:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -35,8 +17,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الهلال والنصر",
-          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
+          "text": "ترتيب الدوري المصري",
+          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "في الجول",
+          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,17 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كورة سيتي",
-          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al-nassr fc",
-          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
+          "text": "نادي بيراميدز",
+          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,26 +44,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al nassr",
-          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "text": "القوات المسلحة العراقية",
+          "created_at": "Wed, 23 Dec 2026 11:50:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "يلا كورة",
-          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "text": "saida mirziyoyeva",
+          "created_at": "Wed, 23 Dec 2026 11:20:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "শেখ হাসিনা",
-          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "text": "لوران بلان",
+          "created_at": "Wed, 23 Dec 2026 10:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +71,28 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نزع السلاح",
-          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "text": "smouha vs pyramids",
+          "created_at": "Wed, 23 Dec 2026 10:40:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "اصالة نصري محمد منير",
+          "created_at": "Wed, 23 Dec 2026 10:40:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سوريا",
+          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
             "growth_percent": null
           }
         }
