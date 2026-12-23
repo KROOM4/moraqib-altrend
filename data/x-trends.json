@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:52:31.550465+00:00",
+  "updated_at": "2026-12-23T16:42:08.696336+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مجلس الوزراء",
-          "created_at": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "text": "كووورة",
+          "created_at": "Wed, 23 Dec 2026 08:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حسام حسن",
-          "created_at": "Tue, 22 Dec 2026 23:40:00 -0800",
+          "text": "مطار الغردقة الدولي",
+          "created_at": "Wed, 23 Dec 2026 08:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,17 +26,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sheikh hasina",
-          "created_at": "Tue, 22 Dec 2026 23:10:00 -0800",
+          "text": "كورة",
+          "created_at": "Wed, 23 Dec 2026 08:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أرقام",
-          "created_at": "Tue, 22 Dec 2026 22:40:00 -0800",
+          "text": "الهلال والنصر",
+          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,8 +44,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد بن سلمان",
-          "created_at": "Tue, 22 Dec 2026 22:30:00 -0800",
+          "text": "كورة سيتي",
+          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "al-nassr fc",
+          "created_at": "Wed, 23 Dec 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "al nassr",
+          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -53,46 +71,28 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاکستان",
-          "created_at": "Tue, 22 Dec 2026 22:10:00 -0800",
+          "text": "يلا كورة",
+          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "শেখ হাসিনা",
+          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نزع السلاح",
+          "created_at": "Wed, 23 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "خليج عُمان",
-          "created_at": "Tue, 22 Dec 2026 21:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شيرين",
-          "created_at": "Tue, 22 Dec 2026 21:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كسوف الشمس",
-          "created_at": "Tue, 22 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منصة مدرستي",
-          "created_at": "Tue, 22 Dec 2026 20:40:00 -0800",
-          "metrics": {
-            "search_volume": "20000+",
             "growth_percent": null
           }
         }
