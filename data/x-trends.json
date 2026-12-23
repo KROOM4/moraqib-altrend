@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:31:24.578136+00:00",
+  "updated_at": "2026-12-23T01:48:00.678657+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صحيفة",
-          "created_at": "Tue, 22 Dec 2026 12:40:00 -0800",
+          "text": "هدف",
+          "created_at": "Tue, 22 Dec 2026 17:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "barnet vs leicester city",
-          "created_at": "Tue, 22 Dec 2026 12:30:00 -0800",
+          "text": "sporting vs estoril",
+          "created_at": "Tue, 22 Dec 2026 14:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,20 +26,65 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "inter milan",
-          "created_at": "Tue, 22 Dec 2026 12:20:00 -0800",
+          "text": "الضمان الاجتماعي",
+          "created_at": "Tue, 22 Dec 2026 14:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الإنتر ضد لاتسيو",
-          "created_at": "Tue, 22 Dec 2026 11:30:00 -0800",
+          "text": "الضمان الاجتماعي المطور",
+          "created_at": "Tue, 22 Dec 2026 14:10:00 -0800",
           "metrics": {
-            "search_volume": "5000+",
+            "search_volume": "500+",
             "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+          "created_at": "Tue, 22 Dec 2026 13:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ابشر",
+          "created_at": "Tue, 22 Dec 2026 13:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ملكية",
+          "created_at": "Tue, 22 Dec 2026 12:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "صحيفة",
+          "created_at": "Tue, 22 Dec 2026 12:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": 150.0
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "barnet vs leicester city",
+          "created_at": "Tue, 22 Dec 2026 12:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": 100.0
           }
         },
         {
@@ -47,53 +92,8 @@
           "text": "inter vs lazio",
           "created_at": "Tue, 22 Dec 2026 11:30:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "supercoppa italiana",
-          "created_at": "Tue, 22 Dec 2026 11:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "x",
-          "created_at": "Tue, 22 Dec 2026 10:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صحة",
-          "created_at": "Tue, 22 Dec 2026 10:20:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "غزل المحلة ضد المقاولون",
-          "created_at": "Tue, 22 Dec 2026 09:50:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إل نينيو",
-          "created_at": "Tue, 22 Dec 2026 09:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
+            "search_volume": "5000+",
+            "growth_percent": 150.0
           }
         }
       ]
