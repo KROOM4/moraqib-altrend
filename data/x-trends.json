@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:37:39.560933+00:00",
+  "updated_at": "2026-12-24T01:58:27.640107+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الأميرة مشاعل ال سعود",
-          "created_at": "Wed, 23 Dec 2026 12:20:00 -0800",
+          "text": "الاميره مشاعل عبدالعزيز ال سعود",
+          "created_at": "Wed, 23 Dec 2026 15:50:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "2000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيب الدوري المصري",
-          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "في الجول",
-          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
+          "text": "الرواتب",
+          "created_at": "Wed, 23 Dec 2026 15:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,19 +26,19 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي بيراميدز",
-          "created_at": "Wed, 23 Dec 2026 12:00:00 -0800",
+          "text": "ترتيبات نادى سموحه – نادى بيراميدز",
+          "created_at": "Wed, 23 Dec 2026 13:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "10000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "القوات المسلحة العراقية",
-          "created_at": "Wed, 23 Dec 2026 11:50:00 -0800",
+          "text": "ترتيبات نادى الزمالك – طلائع الجيش",
+          "created_at": "Wed, 23 Dec 2026 13:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "10000+",
             "growth_percent": null
           }
         },
@@ -56,8 +47,8 @@
           "text": "saida mirziyoyeva",
           "created_at": "Wed, 23 Dec 2026 11:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
+            "search_volume": "200+",
+            "growth_percent": 100.0
           }
         },
         {
@@ -66,7 +57,7 @@
           "created_at": "Wed, 23 Dec 2026 10:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": null
+            "growth_percent": 0.0
           }
         },
         {
@@ -75,13 +66,13 @@
           "created_at": "Wed, 23 Dec 2026 10:40:00 -0800",
           "metrics": {
             "search_volume": "1000+",
-            "growth_percent": null
+            "growth_percent": 0.0
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "اصالة نصري محمد منير",
-          "created_at": "Wed, 23 Dec 2026 10:40:00 -0800",
+          "text": "ترتيبات النادى المصرى – نادى الجونه",
+          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
           "metrics": {
             "search_volume": "10000+",
             "growth_percent": null
@@ -93,6 +84,15 @@
           "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
+            "growth_percent": 0.0
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "وزير الرياضة",
+          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
