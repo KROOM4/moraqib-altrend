@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:57:06.770146+00:00",
+  "updated_at": "2026-12-24T16:35:30.924817+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,62 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bbl",
-          "created_at": "Thu, 24 Dec 2026 00:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شيرين",
-          "created_at": "Thu, 24 Dec 2026 00:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عدوان",
-          "created_at": "Wed, 23 Dec 2026 23:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "البحرين",
-          "created_at": "Wed, 23 Dec 2026 23:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تاكر كارلسون",
-          "created_at": "Wed, 23 Dec 2026 22:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "gdp per capita",
-          "created_at": "Wed, 23 Dec 2026 22:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "منزل",
-          "created_at": "Wed, 23 Dec 2026 22:20:00 -0800",
+          "text": "trabzonspor vs sebat gençlikspor",
+          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -71,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "king",
-          "created_at": "Wed, 23 Dec 2026 21:20:00 -0800",
+          "text": "kamindu mendis",
+          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -80,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نمو",
-          "created_at": "Wed, 23 Dec 2026 21:20:00 -0800",
+          "text": "sharjah vs al ain",
+          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,8 +35,62 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "clippers vs warriors",
-          "created_at": "Wed, 23 Dec 2026 20:50:00 -0800",
+          "text": "كأس تركيا",
+          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "arshdeep singh",
+          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "وزارة الحج والعمرة",
+          "created_at": "Thu, 24 Dec 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الشارقة ضد العين",
+          "created_at": "Thu, 24 Dec 2026 07:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الاتحاد السكندري ضد زد",
+          "created_at": "Thu, 24 Dec 2026 07:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "s-400 missile system",
+          "created_at": "Thu, 24 Dec 2026 07:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ফজলুর রহমান",
+          "created_at": "Thu, 24 Dec 2026 06:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
