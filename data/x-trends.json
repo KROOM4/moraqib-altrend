@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:58:27.640107+00:00",
+  "updated_at": "2026-12-24T08:57:06.770146+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,35 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الاميره مشاعل عبدالعزيز ال سعود",
-          "created_at": "Wed, 23 Dec 2026 15:50:00 -0800",
+          "text": "bbl",
+          "created_at": "Thu, 24 Dec 2026 00:30:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الرواتب",
-          "created_at": "Wed, 23 Dec 2026 15:40:00 -0800",
+          "text": "شيرين",
+          "created_at": "Thu, 24 Dec 2026 00:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "عدوان",
+          "created_at": "Wed, 23 Dec 2026 23:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "البحرين",
+          "created_at": "Wed, 23 Dec 2026 23:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,71 +44,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيبات نادى سموحه – نادى بيراميدز",
-          "created_at": "Wed, 23 Dec 2026 13:20:00 -0800",
+          "text": "تاكر كارلسون",
+          "created_at": "Wed, 23 Dec 2026 22:40:00 -0800",
           "metrics": {
-            "search_volume": "10000+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيبات نادى الزمالك – طلائع الجيش",
-          "created_at": "Wed, 23 Dec 2026 13:20:00 -0800",
+          "text": "gdp per capita",
+          "created_at": "Wed, 23 Dec 2026 22:30:00 -0800",
           "metrics": {
-            "search_volume": "10000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "saida mirziyoyeva",
-          "created_at": "Wed, 23 Dec 2026 11:20:00 -0800",
+          "text": "منزل",
+          "created_at": "Wed, 23 Dec 2026 22:20:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 100.0
+            "search_volume": "500+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "لوران بلان",
-          "created_at": "Wed, 23 Dec 2026 10:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "smouha vs pyramids",
-          "created_at": "Wed, 23 Dec 2026 10:40:00 -0800",
+          "text": "king",
+          "created_at": "Wed, 23 Dec 2026 21:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيبات النادى المصرى – نادى الجونه",
-          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سوريا",
-          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
+          "text": "نمو",
+          "created_at": "Wed, 23 Dec 2026 21:20:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": 0.0
+            "search_volume": "200+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وزير الرياضة",
-          "created_at": "Wed, 23 Dec 2026 10:20:00 -0800",
+          "text": "clippers vs warriors",
+          "created_at": "Wed, 23 Dec 2026 20:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
