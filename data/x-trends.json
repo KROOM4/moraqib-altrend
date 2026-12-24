@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:35:30.924817+00:00",
+  "updated_at": "2026-12-24T21:37:54.302387+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "trabzonspor vs sebat gençlikspor",
-          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "kamindu mendis",
-          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sharjah vs al ain",
-          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
+          "text": "رئيس الاتحاد الدولي لكرة القدم",
+          "created_at": "Thu, 24 Dec 2026 12:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,17 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كأس تركيا",
-          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "arshdeep singh",
-          "created_at": "Thu, 24 Dec 2026 08:00:00 -0800",
+          "text": "prompting claude opus 5.6",
+          "created_at": "Thu, 24 Dec 2026 12:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -53,17 +26,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وزارة الحج والعمرة",
-          "created_at": "Thu, 24 Dec 2026 07:40:00 -0800",
+          "text": "صفقات",
+          "created_at": "Thu, 24 Dec 2026 12:10:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الشارقة ضد العين",
-          "created_at": "Thu, 24 Dec 2026 07:20:00 -0800",
+          "text": "إجازة مرضية",
+          "created_at": "Thu, 24 Dec 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رئيس وزراء إثيوبيا",
+          "created_at": "Thu, 24 Dec 2026 11:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ترتيبات نادي سيراميكا كليوباترا لكرة القدم – النادى الاهلى",
+          "created_at": "Thu, 24 Dec 2026 11:40:00 -0800",
           "metrics": {
             "search_volume": "2000+",
             "growth_percent": null
@@ -71,17 +62,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الاتحاد السكندري ضد زد",
-          "created_at": "Thu, 24 Dec 2026 07:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "s-400 missile system",
-          "created_at": "Thu, 24 Dec 2026 07:10:00 -0800",
+          "text": "حفلة ماجد المهندس",
+          "created_at": "Thu, 24 Dec 2026 11:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,10 +71,28 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ফজলুর রহমান",
-          "created_at": "Thu, 24 Dec 2026 06:50:00 -0800",
+          "text": "في الجول",
+          "created_at": "Thu, 24 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كوره بلس",
+          "created_at": "Thu, 24 Dec 2026 11:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "صندوق التنمية العقاري",
+          "created_at": "Thu, 24 Dec 2026 11:20:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
             "growth_percent": null
           }
         }
