@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:07:35.362905+00:00",
+  "updated_at": "2026-12-25T16:39:03.229033+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "رياض الصلح",
-          "created_at": "Thu, 24 Dec 2026 23:10:00 -0800",
+          "text": "صحيفة عكاظ",
+          "created_at": "Fri, 25 Dec 2026 08:30:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "where is santa",
-          "created_at": "Thu, 24 Dec 2026 22:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "التداول الخوارزمي",
-          "created_at": "Thu, 24 Dec 2026 22:40:00 -0800",
+          "text": "طلال طلاس",
+          "created_at": "Fri, 25 Dec 2026 08:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نادي الاتحاد",
-          "created_at": "Thu, 24 Dec 2026 22:30:00 -0800",
+          "text": "الشيخ احمد عامر",
+          "created_at": "Fri, 25 Dec 2026 08:00:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -44,26 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ملكية",
-          "created_at": "Thu, 24 Dec 2026 22:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مسعود بزشكيان",
-          "created_at": "Thu, 24 Dec 2026 21:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ahmed al-fahad al-ahmed al-sabah",
-          "created_at": "Thu, 24 Dec 2026 20:50:00 -0800",
+          "text": "australia national cricket team",
+          "created_at": "Fri, 25 Dec 2026 07:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,17 +44,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "خليفة حفتر",
-          "created_at": "Thu, 24 Dec 2026 20:30:00 -0800",
+          "text": "ميناء رأس عيسى",
+          "created_at": "Fri, 25 Dec 2026 07:40:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sheikh hasina bangladesh",
-          "created_at": "Thu, 24 Dec 2026 20:20:00 -0800",
+          "text": "bangladesh prime minister sheikh hasina",
+          "created_at": "Fri, 25 Dec 2026 07:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -89,8 +62,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "погода",
-          "created_at": "Thu, 24 Dec 2026 20:00:00 -0800",
+          "text": "شباب الأهلي ضد الوحدة",
+          "created_at": "Fri, 25 Dec 2026 07:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "عاصفة ثلجية",
+          "created_at": "Fri, 25 Dec 2026 07:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "رياض محرز",
+          "created_at": "Fri, 25 Dec 2026 07:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "സമീര് റിസ്വി",
+          "created_at": "Fri, 25 Dec 2026 06:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
