@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:54:38.340810+00:00",
+  "updated_at": "2026-12-25T09:07:35.362905+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عيد الميلاد",
-          "created_at": "Thu, 24 Dec 2026 16:00:00 -0800",
+          "text": "رياض الصلح",
+          "created_at": "Thu, 24 Dec 2026 23:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "where is santa",
+          "created_at": "Thu, 24 Dec 2026 22:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -17,8 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مديري",
-          "created_at": "Thu, 24 Dec 2026 15:00:00 -0800",
+          "text": "التداول الخوارزمي",
+          "created_at": "Thu, 24 Dec 2026 22:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "موارد",
-          "created_at": "Thu, 24 Dec 2026 14:20:00 -0800",
+          "text": "نادي الاتحاد",
+          "created_at": "Thu, 24 Dec 2026 22:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -35,62 +44,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "christmas tree",
-          "created_at": "Thu, 24 Dec 2026 13:10:00 -0800",
+          "text": "ملكية",
+          "created_at": "Thu, 24 Dec 2026 22:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "prompting claude opus 5.6",
-          "created_at": "Thu, 24 Dec 2026 12:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "d3 t20 trophy",
-          "created_at": "Thu, 24 Dec 2026 12:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صفقات",
-          "created_at": "Thu, 24 Dec 2026 12:10:00 -0800",
+          "text": "مسعود بزشكيان",
+          "created_at": "Thu, 24 Dec 2026 21:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إجازة مرضية",
-          "created_at": "Thu, 24 Dec 2026 12:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": 150.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيب الدوري المصري",
-          "created_at": "Thu, 24 Dec 2026 12:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "yallakora",
-          "created_at": "Thu, 24 Dec 2026 12:00:00 -0800",
+          "text": "ahmed al-fahad al-ahmed al-sabah",
+          "created_at": "Thu, 24 Dec 2026 20:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "خليفة حفتر",
+          "created_at": "Thu, 24 Dec 2026 20:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sheikh hasina bangladesh",
+          "created_at": "Thu, 24 Dec 2026 20:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "погода",
+          "created_at": "Thu, 24 Dec 2026 20:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
