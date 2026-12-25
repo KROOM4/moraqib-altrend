@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:39:03.229033+00:00",
+  "updated_at": "2026-12-25T21:39:17.927849+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صحيفة عكاظ",
-          "created_at": "Fri, 25 Dec 2026 08:30:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طلال طلاس",
-          "created_at": "Fri, 25 Dec 2026 08:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الشيخ احمد عامر",
-          "created_at": "Fri, 25 Dec 2026 08:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "australia national cricket team",
-          "created_at": "Fri, 25 Dec 2026 07:50:00 -0800",
+          "text": "celtics vs heat",
+          "created_at": "Fri, 25 Dec 2026 12:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,44 +17,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ميناء رأس عيسى",
-          "created_at": "Fri, 25 Dec 2026 07:40:00 -0800",
+          "text": "بنيامين نتنياهو",
+          "created_at": "Fri, 25 Dec 2026 12:20:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bangladesh prime minister sheikh hasina",
-          "created_at": "Fri, 25 Dec 2026 07:40:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شباب الأهلي ضد الوحدة",
-          "created_at": "Fri, 25 Dec 2026 07:20:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عاصفة ثلجية",
-          "created_at": "Fri, 25 Dec 2026 07:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "رياض محرز",
-          "created_at": "Fri, 25 Dec 2026 07:00:00 -0800",
+          "text": "الشيخ أحمد عامر معلم القرآن",
+          "created_at": "Fri, 25 Dec 2026 11:20:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +35,64 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "സമീര് റിസ്വി",
-          "created_at": "Fri, 25 Dec 2026 06:30:00 -0800",
+          "text": "پاسپورٹ",
+          "created_at": "Fri, 25 Dec 2026 10:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جورجي جيسوس",
+          "created_at": "Fri, 25 Dec 2026 10:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "إينيغو مارتينيز",
+          "created_at": "Fri, 25 Dec 2026 09:50:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "knicks vs spurs",
+          "created_at": "Fri, 25 Dec 2026 09:30:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "dance",
+          "created_at": "Fri, 25 Dec 2026 09:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "oppo a7 ultra",
+          "created_at": "Fri, 25 Dec 2026 09:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مصطفى طلاس",
+          "created_at": "Fri, 25 Dec 2026 09:00:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
             "growth_percent": null
           }
         }
