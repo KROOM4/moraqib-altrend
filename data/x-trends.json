@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:45:02.659706+00:00",
+  "updated_at": "2026-12-26T15:21:47.709021+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ollie robinson",
-          "created_at": "Sat, 26 Dec 2026 00:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "শেখ হাসিনা",
-          "created_at": "Sat, 26 Dec 2026 00:30:00 -0800",
+          "text": "رواتب",
+          "created_at": "Sat, 26 Dec 2026 07:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,26 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "king movie collection",
-          "created_at": "Sat, 26 Dec 2026 00:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "south africa vs england",
-          "created_at": "Sat, 26 Dec 2026 00:00:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "passport fraud",
-          "created_at": "Sat, 26 Dec 2026 00:00:00 -0800",
+          "text": "fulham vs brighton",
+          "created_at": "Sat, 26 Dec 2026 06:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مارينو بوسيتش",
-          "created_at": "Fri, 25 Dec 2026 23:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ميريح ديميرال",
-          "created_at": "Fri, 25 Dec 2026 22:50:00 -0800",
+          "text": "فولهام ضد برايتون",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -71,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ماذا قالت اصاله عن محمد منير",
-          "created_at": "Fri, 25 Dec 2026 22:40:00 -0800",
+          "text": "صحيفة",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,19 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طقس",
-          "created_at": "Fri, 25 Dec 2026 22:40:00 -0800",
+          "text": "إيفرتون ضد سندرلاند",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "സ്വര്ണം",
-          "created_at": "Fri, 25 Dec 2026 21:30:00 -0800",
+          "text": "إيبسويتش تاون ضد برينتفورد",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ipswich town vs brentford",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "melbourne stars vs perth scorchers standings",
+          "created_at": "Sat, 26 Dec 2026 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "everton vs sunderland",
+          "created_at": "Sat, 26 Dec 2026 06:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "متى اذان المغرب",
+          "created_at": "Sat, 26 Dec 2026 06:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
