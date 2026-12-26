@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:49:58.000299+00:00",
+  "updated_at": "2026-12-26T08:45:02.659706+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "علي الزيدي",
-          "created_at": "Fri, 25 Dec 2026 17:30:00 -0800",
+          "text": "ollie robinson",
+          "created_at": "Sat, 26 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قمر",
-          "created_at": "Fri, 25 Dec 2026 15:30:00 -0800",
+          "text": "শেখ হাসিনা",
+          "created_at": "Sat, 26 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "aus vs nz",
-          "created_at": "Fri, 25 Dec 2026 14:50:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هيفاء وهبي",
-          "created_at": "Fri, 25 Dec 2026 14:30:00 -0800",
+          "text": "king movie collection",
+          "created_at": "Sat, 26 Dec 2026 00:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,53 +35,62 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "lakers vs 76ers",
-          "created_at": "Fri, 25 Dec 2026 14:20:00 -0800",
+          "text": "south africa vs england",
+          "created_at": "Sat, 26 Dec 2026 00:00:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "10000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "emily in paris",
-          "created_at": "Fri, 25 Dec 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "celtics vs heat",
-          "created_at": "Fri, 25 Dec 2026 12:50:00 -0800",
+          "text": "passport fraud",
+          "created_at": "Sat, 26 Dec 2026 00:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": 100.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بنيامين نتنياهو",
-          "created_at": "Fri, 25 Dec 2026 12:20:00 -0800",
+          "text": "مارينو بوسيتش",
+          "created_at": "Fri, 25 Dec 2026 23:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
-            "growth_percent": 0.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الشيخ أحمد عامر معلم القرآن",
-          "created_at": "Fri, 25 Dec 2026 11:20:00 -0800",
+          "text": "ميريح ديميرال",
+          "created_at": "Fri, 25 Dec 2026 22:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ماذا قالت اصاله عن محمد منير",
+          "created_at": "Fri, 25 Dec 2026 22:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": 150.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "home alone",
-          "created_at": "Fri, 25 Dec 2026 11:00:00 -0800",
+          "text": "طقس",
+          "created_at": "Fri, 25 Dec 2026 22:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "സ്വര്ണം",
+          "created_at": "Fri, 25 Dec 2026 21:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
