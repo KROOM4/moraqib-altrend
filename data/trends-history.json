@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-26T15:21:47.709021+00:00",
+  "updated_at": "2026-12-26T19:44:59.486319+00:00",
   "trends": {
-    "رواتب": {
-      "volume": 100.0,
-      "raw_volume": "100+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "fulham vs brighton": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "فولهام ضد برايتون": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "صحيفة": {
-      "volume": 500.0,
-      "raw_volume": "500+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "إيفرتون ضد سندرلاند": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "إيبسويتش تاون ضد برينتفورد": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "ipswich town vs brentford": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "melbourne stars vs perth scorchers standings": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "everton vs sunderland": {
-      "volume": 200.0,
-      "raw_volume": "200+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
-    },
-    "متى اذان المغرب": {
+    "newcastle vs man city": {
       "volume": 2000.0,
       "raw_volume": "2000+",
-      "updated_at": "2026-12-26T15:21:47.709021+00:00"
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "نيوكاسل يونايتد ضد مان سيتي": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "سبق": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "harmanpreet kaur": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "prema rawat": {
+      "volume": 100.0,
+      "raw_volume": "100+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "مصطفى العادل": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "سقوط شظايا صاروخ": {
+      "volume": 2000.0,
+      "raw_volume": "2000+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "météo demain": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "قاض": {
+      "volume": 500.0,
+      "raw_volume": "500+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
+    },
+    "afc champions league": {
+      "volume": 200.0,
+      "raw_volume": "200+",
+      "updated_at": "2026-12-26T19:44:59.486319+00:00"
     }
   }
 }
