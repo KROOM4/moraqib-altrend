@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:39:17.927849+00:00",
+  "updated_at": "2026-12-26T01:49:58.000299+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,11 +8,65 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "celtics vs heat",
-          "created_at": "Fri, 25 Dec 2026 12:50:00 -0800",
+          "text": "علي الزيدي",
+          "created_at": "Fri, 25 Dec 2026 17:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "قمر",
+          "created_at": "Fri, 25 Dec 2026 15:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "aus vs nz",
+          "created_at": "Fri, 25 Dec 2026 14:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "هيفاء وهبي",
+          "created_at": "Fri, 25 Dec 2026 14:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "lakers vs 76ers",
+          "created_at": "Fri, 25 Dec 2026 14:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "emily in paris",
+          "created_at": "Fri, 25 Dec 2026 14:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "celtics vs heat",
+          "created_at": "Fri, 25 Dec 2026 12:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": 100.0
           }
         },
         {
@@ -21,7 +75,7 @@
           "created_at": "Fri, 25 Dec 2026 12:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
-            "growth_percent": null
+            "growth_percent": 0.0
           }
         },
         {
@@ -29,70 +83,16 @@
           "text": "الشيخ أحمد عامر معلم القرآن",
           "created_at": "Fri, 25 Dec 2026 11:20:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاسپورٹ",
-          "created_at": "Fri, 25 Dec 2026 10:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جورجي جيسوس",
-          "created_at": "Fri, 25 Dec 2026 10:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إينيغو مارتينيز",
-          "created_at": "Fri, 25 Dec 2026 09:50:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "knicks vs spurs",
-          "created_at": "Fri, 25 Dec 2026 09:30:00 -0800",
-          "metrics": {
             "search_volume": "500+",
-            "growth_percent": null
+            "growth_percent": 150.0
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "dance",
-          "created_at": "Fri, 25 Dec 2026 09:30:00 -0800",
+          "text": "home alone",
+          "created_at": "Fri, 25 Dec 2026 11:00:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "oppo a7 ultra",
-          "created_at": "Fri, 25 Dec 2026 09:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مصطفى طلاس",
-          "created_at": "Fri, 25 Dec 2026 09:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         }
