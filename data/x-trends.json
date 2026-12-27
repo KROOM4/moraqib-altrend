@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:38:59.822530+00:00",
+  "updated_at": "2026-12-27T09:30:00.098674+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "todd murphy",
-          "created_at": "Sat, 26 Dec 2026 18:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ماتش",
-          "created_at": "Sat, 26 Dec 2026 16:30:00 -0800",
+          "text": "عاهل",
+          "created_at": "Sun, 27 Dec 2026 01:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,26 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نائب أمير منطقة الرياض",
-          "created_at": "Sat, 26 Dec 2026 16:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سلة",
-          "created_at": "Sat, 26 Dec 2026 16:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "البنك المركزي",
-          "created_at": "Sat, 26 Dec 2026 14:50:00 -0800",
+          "text": "sri lanka national cricket team",
+          "created_at": "Sun, 27 Dec 2026 01:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,46 +26,73 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فارس",
-          "created_at": "Sat, 26 Dec 2026 14:10:00 -0800",
+          "text": "jamie smith",
+          "created_at": "Sun, 27 Dec 2026 01:00:00 -0800",
           "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": 0.0
+            "search_volume": "100+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ضمان",
-          "created_at": "Sat, 26 Dec 2026 13:10:00 -0800",
+          "text": "كمال أبو رية",
+          "created_at": "Sun, 27 Dec 2026 00:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "القضارف",
+          "created_at": "Sun, 27 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": 150.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فيروس كورونا ايطاليا",
-          "created_at": "Sat, 26 Dec 2026 13:10:00 -0800",
+          "text": "മിസൈല്",
+          "created_at": "Sun, 27 Dec 2026 00:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": 0.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الضمان الاجتماعي",
-          "created_at": "Sat, 26 Dec 2026 13:00:00 -0800",
+          "text": "شيرين",
+          "created_at": "Sun, 27 Dec 2026 00:00:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
-            "growth_percent": 100.0
+            "search_volume": "100+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الضمان",
-          "created_at": "Sat, 26 Dec 2026 13:00:00 -0800",
+          "text": "hezbollah",
+          "created_at": "Sat, 26 Dec 2026 23:30:00 -0800",
           "metrics": {
-            "search_volume": "5000+",
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ناصر بن حمد آل خليفة",
+          "created_at": "Sat, 26 Dec 2026 22:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "michael rae",
+          "created_at": "Sat, 26 Dec 2026 22:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
