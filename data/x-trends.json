@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:30:00.098674+00:00",
+  "updated_at": "2026-12-27T16:40:32.638480+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عاهل",
-          "created_at": "Sun, 27 Dec 2026 01:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sri lanka national cricket team",
-          "created_at": "Sun, 27 Dec 2026 01:10:00 -0800",
+          "text": "janith liyanage",
+          "created_at": "Sun, 27 Dec 2026 08:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -26,17 +17,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "jamie smith",
-          "created_at": "Sun, 27 Dec 2026 01:00:00 -0800",
+          "text": "النصر والهلال",
+          "created_at": "Sun, 27 Dec 2026 08:30:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كمال أبو رية",
-          "created_at": "Sun, 27 Dec 2026 00:50:00 -0800",
+          "text": "شكوى",
+          "created_at": "Sun, 27 Dec 2026 08:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -44,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "القضارف",
-          "created_at": "Sun, 27 Dec 2026 00:30:00 -0800",
+          "text": "dasun shanaka",
+          "created_at": "Sun, 27 Dec 2026 08:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -53,8 +44,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "മിസൈല്",
-          "created_at": "Sun, 27 Dec 2026 00:10:00 -0800",
+          "text": "mohammed siraj",
+          "created_at": "Sun, 27 Dec 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سالم الدوسري",
+          "created_at": "Sun, 27 Dec 2026 07:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -62,17 +62,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شيرين",
-          "created_at": "Sun, 27 Dec 2026 00:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "hezbollah",
-          "created_at": "Sat, 26 Dec 2026 23:30:00 -0800",
+          "text": "تشيلسي",
+          "created_at": "Sun, 27 Dec 2026 07:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -80,17 +71,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ناصر بن حمد آل خليفة",
-          "created_at": "Sat, 26 Dec 2026 22:50:00 -0800",
+          "text": "man utd vs nottm forest",
+          "created_at": "Sun, 27 Dec 2026 07:40:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "5000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "michael rae",
-          "created_at": "Sat, 26 Dec 2026 22:50:00 -0800",
+          "text": "ديوان المظالم",
+          "created_at": "Sun, 27 Dec 2026 07:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "joão pedro",
+          "created_at": "Sun, 27 Dec 2026 07:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
