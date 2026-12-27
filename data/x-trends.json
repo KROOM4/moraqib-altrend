@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:07:42.633576+00:00",
+  "updated_at": "2026-12-27T02:38:59.822530+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,26 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "فارس",
-          "created_at": "Sat, 26 Dec 2026 14:10:00 -0800",
+          "text": "todd murphy",
+          "created_at": "Sat, 26 Dec 2026 18:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ماتش",
+          "created_at": "Sat, 26 Dec 2026 16:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نائب أمير منطقة الرياض",
+          "created_at": "Sat, 26 Dec 2026 16:00:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -17,11 +35,38 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ضمان",
-          "created_at": "Sat, 26 Dec 2026 13:10:00 -0800",
+          "text": "سلة",
+          "created_at": "Sat, 26 Dec 2026 16:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "البنك المركزي",
+          "created_at": "Sat, 26 Dec 2026 14:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "فارس",
+          "created_at": "Sat, 26 Dec 2026 14:10:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": 0.0
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ضمان",
+          "created_at": "Sat, 26 Dec 2026 13:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": 150.0
           }
         },
         {
@@ -30,7 +75,7 @@
           "created_at": "Sat, 26 Dec 2026 13:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": null
+            "growth_percent": 0.0
           }
         },
         {
@@ -38,61 +83,16 @@
           "text": "الضمان الاجتماعي",
           "created_at": "Sat, 26 Dec 2026 13:00:00 -0800",
           "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
+            "search_volume": "20000+",
+            "growth_percent": 100.0
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شظايا صاروخ الرياض",
+          "text": "الضمان",
           "created_at": "Sat, 26 Dec 2026 13:00:00 -0800",
           "metrics": {
             "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جنات",
-          "created_at": "Sat, 26 Dec 2026 12:50:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الراتب",
-          "created_at": "Sat, 26 Dec 2026 12:40:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بلال ابو عيسى",
-          "created_at": "Sat, 26 Dec 2026 12:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سيموني إنزاغي",
-          "created_at": "Sat, 26 Dec 2026 12:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طلال طلاس وزير الدفاع السوري",
-          "created_at": "Sat, 26 Dec 2026 12:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
             "growth_percent": null
           }
         }
