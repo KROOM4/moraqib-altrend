@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:16:57.227666+00:00",
+  "updated_at": "2026-12-28T08:21:52.608455+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,17 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محام",
-          "created_at": "Sun, 27 Dec 2026 16:20:00 -0800",
+          "text": "سعر الدولار اليوم",
+          "created_at": "Mon, 28 Dec 2026 00:10:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "indian idol legends return winner",
-          "created_at": "Sun, 27 Dec 2026 13:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيبات نادى بيراميدز – نادى الزمالك",
-          "created_at": "Sun, 27 Dec 2026 13:20:00 -0800",
-          "metrics": {
-            "search_volume": "20000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "crystal palace f.c. vs arsenal f.c. standings",
-          "created_at": "Sun, 27 Dec 2026 13:10:00 -0800",
+          "text": "حساب المواطن",
+          "created_at": "Mon, 28 Dec 2026 00:00:00 -0800",
           "metrics": {
             "search_volume": "2000+",
             "growth_percent": null
@@ -44,17 +26,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيب الدوري الانجليزي",
-          "created_at": "Sun, 27 Dec 2026 12:50:00 -0800",
+          "text": "sheikh hasina",
+          "created_at": "Mon, 28 Dec 2026 00:00:00 -0800",
           "metrics": {
-            "search_volume": "500+",
-            "growth_percent": 0.0
+            "search_volume": "200+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كرياتين",
-          "created_at": "Sun, 27 Dec 2026 12:50:00 -0800",
+          "text": "كوبا",
+          "created_at": "Sun, 27 Dec 2026 23:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أحمد منيب",
+          "created_at": "Sun, 27 Dec 2026 23:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "cuba",
+          "created_at": "Sun, 27 Dec 2026 23:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "حسینہ واجد",
+          "created_at": "Sun, 27 Dec 2026 23:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,8 +71,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "القائد حمدي شكري الصبيحي",
-          "created_at": "Sun, 27 Dec 2026 12:40:00 -0800",
+          "text": "الرياض",
+          "created_at": "Sun, 27 Dec 2026 23:00:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -71,29 +80,20 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جورجينا رودريغيز",
-          "created_at": "Sun, 27 Dec 2026 12:30:00 -0800",
+          "text": "tom blundell",
+          "created_at": "Sun, 27 Dec 2026 22:00:00 -0800",
+          "metrics": {
+            "search_volume": "5000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أرقام",
+          "created_at": "Sun, 27 Dec 2026 21:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": 100.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ترتيب الدوري المصري",
-          "created_at": "Sun, 27 Dec 2026 12:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الوداد الرياضي ضد حسنية أكادير",
-          "created_at": "Sun, 27 Dec 2026 11:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
+            "growth_percent": null
           }
         }
       ]
