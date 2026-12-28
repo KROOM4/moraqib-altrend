@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:21:52.608455+00:00",
+  "updated_at": "2026-12-28T19:28:10.069888+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سعر الدولار اليوم",
-          "created_at": "Mon, 28 Dec 2026 00:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حساب المواطن",
-          "created_at": "Mon, 28 Dec 2026 00:00:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sheikh hasina",
-          "created_at": "Mon, 28 Dec 2026 00:00:00 -0800",
+          "text": "نمو",
+          "created_at": "Mon, 28 Dec 2026 10:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -35,44 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كوبا",
-          "created_at": "Sun, 27 Dec 2026 23:30:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أحمد منيب",
-          "created_at": "Sun, 27 Dec 2026 23:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "cuba",
-          "created_at": "Sun, 27 Dec 2026 23:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حسینہ واجد",
-          "created_at": "Sun, 27 Dec 2026 23:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الرياض",
-          "created_at": "Sun, 27 Dec 2026 23:00:00 -0800",
+          "text": "ترتيبات نادى الجونه – غزل المحلة",
+          "created_at": "Mon, 28 Dec 2026 10:30:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -80,17 +26,71 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "tom blundell",
-          "created_at": "Sun, 27 Dec 2026 22:00:00 -0800",
+          "text": "مستثمر",
+          "created_at": "Mon, 28 Dec 2026 10:20:00 -0800",
           "metrics": {
-            "search_volume": "5000+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أرقام",
-          "created_at": "Sun, 27 Dec 2026 21:50:00 -0800",
+          "text": "al ahly vs al ittihad",
+          "created_at": "Mon, 28 Dec 2026 09:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "هطول",
+          "created_at": "Mon, 28 Dec 2026 09:30:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الأهلي ضد الاتحاد السكندري",
+          "created_at": "Mon, 28 Dec 2026 09:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جلوب سوكر",
+          "created_at": "Mon, 28 Dec 2026 09:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جنات",
+          "created_at": "Mon, 28 Dec 2026 08:50:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "মাশরাফি মর্তুজা",
+          "created_at": "Mon, 28 Dec 2026 08:50:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أسعد حسن الشيباني",
+          "created_at": "Mon, 28 Dec 2026 08:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
