@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:37:08.971819+00:00",
+  "updated_at": "2026-12-29T10:05:39.243484+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sheikh hasina bangladesh",
-          "created_at": "Mon, 28 Dec 2026 18:00:00 -0800",
+          "text": "donald trump",
+          "created_at": "Tue, 29 Dec 2026 00:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -17,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al ahly sc vs al ittihad alexandria club standings",
-          "created_at": "Mon, 28 Dec 2026 13:30:00 -0800",
+          "text": "اليَمَن",
+          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "5000+",
             "growth_percent": null
@@ -26,35 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عاصفة رعدية",
-          "created_at": "Mon, 28 Dec 2026 13:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "porto vs nacional",
-          "created_at": "Mon, 28 Dec 2026 12:20:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "houthis attack saudi arabia",
-          "created_at": "Mon, 28 Dec 2026 11:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كورونا",
-          "created_at": "Mon, 28 Dec 2026 11:00:00 -0800",
+          "text": "محمد البرادعي",
+          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "2000+",
             "growth_percent": null
@@ -62,26 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نمو",
-          "created_at": "Mon, 28 Dec 2026 10:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مستثمر",
-          "created_at": "Mon, 28 Dec 2026 10:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "six kings slam",
-          "created_at": "Mon, 28 Dec 2026 10:20:00 -0800",
+          "text": "honor choice 17 mini",
+          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,11 +44,56 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هطول",
-          "created_at": "Mon, 28 Dec 2026 09:30:00 -0800",
+          "text": "شركة المملكة القابضة",
+          "created_at": "Tue, 29 Dec 2026 00:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جوائز جلوب سوكر",
+          "created_at": "Mon, 28 Dec 2026 23:40:00 -0800",
           "metrics": {
             "search_volume": "500+",
-            "growth_percent": -50.0
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "تكافل الراجحي",
+          "created_at": "Mon, 28 Dec 2026 23:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "حرس الحدود السعودي",
+          "created_at": "Mon, 28 Dec 2026 23:30:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "پاکستان",
+          "created_at": "Mon, 28 Dec 2026 23:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "big ticket",
+          "created_at": "Mon, 28 Dec 2026 22:50:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
           }
         }
       ]
