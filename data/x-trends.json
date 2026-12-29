@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:05:39.243484+00:00",
+  "updated_at": "2026-12-29T18:07:09.398651+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,35 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "donald trump",
-          "created_at": "Tue, 29 Dec 2026 00:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "اليَمَن",
-          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
-          "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد البرادعي",
-          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "honor choice 17 mini",
-          "created_at": "Tue, 29 Dec 2026 00:30:00 -0800",
+          "text": "صابر الرباعي",
+          "created_at": "Tue, 29 Dec 2026 09:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شركة المملكة القابضة",
-          "created_at": "Tue, 29 Dec 2026 00:10:00 -0800",
+          "text": "prema rawat",
+          "created_at": "Tue, 29 Dec 2026 09:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,8 +26,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جوائز جلوب سوكر",
-          "created_at": "Mon, 28 Dec 2026 23:40:00 -0800",
+          "text": "جلال الشرقاوي",
+          "created_at": "Tue, 29 Dec 2026 08:30:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "south africa vs india",
+          "created_at": "Tue, 29 Dec 2026 08:10:00 -0800",
+          "metrics": {
+            "search_volume": "10000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الأول بارك",
+          "created_at": "Tue, 29 Dec 2026 07:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -62,8 +53,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تكافل الراجحي",
-          "created_at": "Mon, 28 Dec 2026 23:40:00 -0800",
+          "text": "किंग",
+          "created_at": "Tue, 29 Dec 2026 07:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,8 +62,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حرس الحدود السعودي",
-          "created_at": "Mon, 28 Dec 2026 23:30:00 -0800",
+          "text": "العين ضد عجمان",
+          "created_at": "Tue, 29 Dec 2026 07:30:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "বাংলাদেশ",
+          "created_at": "Tue, 29 Dec 2026 07:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -80,8 +80,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "پاکستان",
-          "created_at": "Mon, 28 Dec 2026 23:00:00 -0800",
+          "text": "سوق مالية",
+          "created_at": "Tue, 29 Dec 2026 07:10:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -89,8 +89,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "big ticket",
-          "created_at": "Mon, 28 Dec 2026 22:50:00 -0800",
+          "text": "جامعة أم القرى مكة المكرمة",
+          "created_at": "Tue, 29 Dec 2026 07:00:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
