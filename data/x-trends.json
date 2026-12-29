@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:07:09.398651+00:00",
+  "updated_at": "2026-12-29T23:44:45.750444+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صابر الرباعي",
-          "created_at": "Tue, 29 Dec 2026 09:10:00 -0800",
+          "text": "هنادي الكندري وسعود بوشهري",
+          "created_at": "Tue, 29 Dec 2026 14:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,26 +17,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "prema rawat",
-          "created_at": "Tue, 29 Dec 2026 09:10:00 -0800",
+          "text": "بنفيكا ضد سبورتينغ",
+          "created_at": "Tue, 29 Dec 2026 14:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جلال الشرقاوي",
-          "created_at": "Tue, 29 Dec 2026 08:30:00 -0800",
+          "text": "مريم الخشت",
+          "created_at": "Tue, 29 Dec 2026 13:40:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "south africa vs india",
-          "created_at": "Tue, 29 Dec 2026 08:10:00 -0800",
+          "text": "benfica vs sporting",
+          "created_at": "Tue, 29 Dec 2026 12:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "derby county vs sheffield united",
+          "created_at": "Tue, 29 Dec 2026 12:00:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "everton vs man city",
+          "created_at": "Tue, 29 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "10000+",
             "growth_percent": null
@@ -44,17 +62,26 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الأول بارك",
-          "created_at": "Tue, 29 Dec 2026 07:50:00 -0800",
+          "text": "إيفرتون ضد مان سيتي",
+          "created_at": "Tue, 29 Dec 2026 11:30:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "10000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "किंग",
-          "created_at": "Tue, 29 Dec 2026 07:40:00 -0800",
+          "text": "كتائب حزب الله",
+          "created_at": "Tue, 29 Dec 2026 11:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "shree charani",
+          "created_at": "Tue, 29 Dec 2026 11:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,37 +89,10 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "العين ضد عجمان",
-          "created_at": "Tue, 29 Dec 2026 07:30:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "বাংলাদেশ",
-          "created_at": "Tue, 29 Dec 2026 07:30:00 -0800",
+          "text": "deepti sharma",
+          "created_at": "Tue, 29 Dec 2026 11:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سوق مالية",
-          "created_at": "Tue, 29 Dec 2026 07:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جامعة أم القرى مكة المكرمة",
-          "created_at": "Tue, 29 Dec 2026 07:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
             "growth_percent": null
           }
         }
