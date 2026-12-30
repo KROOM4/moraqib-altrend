@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:57:34.113988+00:00",
+  "updated_at": "2026-12-30T19:39:51.952924+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مصرف",
-          "created_at": "Wed, 30 Dec 2026 03:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جوليان كينونيس لاعب القادسية",
-          "created_at": "Wed, 30 Dec 2026 03:50:00 -0800",
+          "text": "aston villa vs liverpool",
+          "created_at": "Wed, 30 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -26,53 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جنيه مصري",
-          "created_at": "Wed, 30 Dec 2026 03:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أنصار الله الحوثيون",
-          "created_at": "Wed, 30 Dec 2026 02:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مجلس الوزراء السعودي",
-          "created_at": "Wed, 30 Dec 2026 02:30:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الدفاع المدني",
-          "created_at": "Wed, 30 Dec 2026 01:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ساندرا شهاب",
-          "created_at": "Wed, 30 Dec 2026 00:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "general dynamics f-16 fighting falcon",
-          "created_at": "Wed, 30 Dec 2026 00:40:00 -0800",
+          "text": "ipswich town vs chelsea",
+          "created_at": "Wed, 30 Dec 2026 11:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -80,8 +26,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "كيم جونغ أون",
-          "created_at": "Wed, 30 Dec 2026 00:20:00 -0800",
+          "text": "coventry vs brentford",
+          "created_at": "Wed, 30 Dec 2026 11:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "كريستال بالاس ضد بورنموث",
+          "created_at": "Wed, 30 Dec 2026 11:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الوداد الرياضي ضد الجيش الملكي",
+          "created_at": "Wed, 30 Dec 2026 11:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "نيوكاسل يونايتد ضد نوتينغهام فورست",
+          "created_at": "Wed, 30 Dec 2026 10:50:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -89,10 +62,37 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "സ്വര്ണം",
-          "created_at": "Wed, 30 Dec 2026 00:00:00 -0800",
+          "text": "newcastle vs nottm forest",
+          "created_at": "Wed, 30 Dec 2026 10:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "palace vs bournemouth",
+          "created_at": "Wed, 30 Dec 2026 10:50:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "man utd vs sunderland",
+          "created_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "fulham vs arsenal",
+          "created_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
