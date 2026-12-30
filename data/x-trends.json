@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:48:17.590676+00:00",
+  "updated_at": "2026-12-30T11:57:34.113988+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "australia vs new zealand",
-          "created_at": "Tue, 29 Dec 2026 19:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather",
-          "created_at": "Tue, 29 Dec 2026 19:30:00 -0800",
-          "metrics": {
-            "search_volume": "10000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather today",
-          "created_at": "Tue, 29 Dec 2026 19:30:00 -0800",
+          "text": "مصرف",
+          "created_at": "Wed, 30 Dec 2026 03:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -35,8 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وكالة الأنباء السعودية",
-          "created_at": "Tue, 29 Dec 2026 19:10:00 -0800",
+          "text": "جوليان كينونيس لاعب القادسية",
+          "created_at": "Wed, 30 Dec 2026 03:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -44,8 +26,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ضباب",
-          "created_at": "Tue, 29 Dec 2026 18:40:00 -0800",
+          "text": "جنيه مصري",
+          "created_at": "Wed, 30 Dec 2026 03:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "أنصار الله الحوثيون",
+          "created_at": "Wed, 30 Dec 2026 02:40:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مجلس الوزراء السعودي",
+          "created_at": "Wed, 30 Dec 2026 02:30:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الدفاع المدني",
+          "created_at": "Wed, 30 Dec 2026 01:10:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ساندرا شهاب",
+          "created_at": "Wed, 30 Dec 2026 00:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "general dynamics f-16 fighting falcon",
+          "created_at": "Wed, 30 Dec 2026 00:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,47 +80,20 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ماتش",
-          "created_at": "Tue, 29 Dec 2026 18:20:00 -0800",
+          "text": "كيم جونغ أون",
+          "created_at": "Wed, 30 Dec 2026 00:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نفتالي بينيت",
-          "created_at": "Tue, 29 Dec 2026 18:10:00 -0800",
+          "text": "സ്വര്ണം",
+          "created_at": "Wed, 30 Dec 2026 00:00:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "500+",
             "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "شات",
-          "created_at": "Tue, 29 Dec 2026 17:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "هنادي الكندري وسعود بوشهري",
-          "created_at": "Tue, 29 Dec 2026 14:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بنفيكا ضد سبورتينغ",
-          "created_at": "Tue, 29 Dec 2026 14:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": 0.0
           }
         }
       ]
