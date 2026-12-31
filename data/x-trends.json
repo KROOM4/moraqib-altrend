@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:27:31.343547+00:00",
+  "updated_at": "2026-12-31T15:47:10.607145+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "honor",
-          "created_at": "Wed, 30 Dec 2026 23:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "أمير الكويت",
-          "created_at": "Wed, 30 Dec 2026 22:50:00 -0800",
+          "text": "العربية",
+          "created_at": "Thu, 31 Dec 2026 07:40:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,17 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جامعة القصيم",
-          "created_at": "Wed, 30 Dec 2026 22:50:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "lottery",
-          "created_at": "Wed, 30 Dec 2026 21:40:00 -0800",
+          "text": "egypt cup",
+          "created_at": "Thu, 31 Dec 2026 07:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -44,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "صابرين",
-          "created_at": "Wed, 30 Dec 2026 21:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "happy new year",
-          "created_at": "Wed, 30 Dec 2026 21:10:00 -0800",
+          "text": "الاتفاق",
+          "created_at": "Thu, 31 Dec 2026 07:00:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,8 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مايكروسوفت",
-          "created_at": "Wed, 30 Dec 2026 21:10:00 -0800",
+          "text": "في الجول",
+          "created_at": "Thu, 31 Dec 2026 06:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,28 +44,55 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ai",
-          "created_at": "Wed, 30 Dec 2026 20:20:00 -0800",
+          "text": "বাংলাদেশ ব্যাংক",
+          "created_at": "Thu, 31 Dec 2026 06:50:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "100+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مدرستي",
-          "created_at": "Wed, 30 Dec 2026 20:10:00 -0800",
-          "metrics": {
-            "search_volume": "20000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قوقل",
-          "created_at": "Wed, 30 Dec 2026 20:10:00 -0800",
+          "text": "الخلود ضد الحزم",
+          "created_at": "Thu, 31 Dec 2026 06:20:00 -0800",
           "metrics": {
             "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الهلال والنصر",
+          "created_at": "Thu, 31 Dec 2026 06:20:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الهيئة العامة للنقل",
+          "created_at": "Thu, 31 Dec 2026 06:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الاتحاد والتعاون",
+          "created_at": "Thu, 31 Dec 2026 05:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سعر",
+          "created_at": "Thu, 31 Dec 2026 05:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
             "growth_percent": null
           }
         }
