@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:41:16.553095+00:00",
+  "updated_at": "2026-12-31T07:27:31.343547+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "نفاذ",
-          "created_at": "Wed, 30 Dec 2026 16:00:00 -0800",
+          "text": "honor",
+          "created_at": "Wed, 30 Dec 2026 23:00:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -17,44 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ايجار",
-          "created_at": "Wed, 30 Dec 2026 14:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ابناؤنا في الخارج",
-          "created_at": "Wed, 30 Dec 2026 14:10:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "التأمينات الاجتماعية",
-          "created_at": "Wed, 30 Dec 2026 14:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ساند",
-          "created_at": "Wed, 30 Dec 2026 13:50:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "حسان تمبكتي",
-          "created_at": "Wed, 30 Dec 2026 13:50:00 -0800",
+          "text": "أمير الكويت",
+          "created_at": "Wed, 30 Dec 2026 22:50:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,17 +26,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "التقاعد",
-          "created_at": "Wed, 30 Dec 2026 13:40:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الملك سلمان",
-          "created_at": "Wed, 30 Dec 2026 13:30:00 -0800",
+          "text": "جامعة القصيم",
+          "created_at": "Wed, 30 Dec 2026 22:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -80,8 +35,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "محمد قادر ميتي",
-          "created_at": "Wed, 30 Dec 2026 13:30:00 -0800",
+          "text": "lottery",
+          "created_at": "Wed, 30 Dec 2026 21:40:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "صابرين",
+          "created_at": "Wed, 30 Dec 2026 21:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -89,10 +53,46 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ليلة رأس السنة",
-          "created_at": "Wed, 30 Dec 2026 13:10:00 -0800",
+          "text": "happy new year",
+          "created_at": "Wed, 30 Dec 2026 21:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مايكروسوفت",
+          "created_at": "Wed, 30 Dec 2026 21:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "ai",
+          "created_at": "Wed, 30 Dec 2026 20:20:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "مدرستي",
+          "created_at": "Wed, 30 Dec 2026 20:10:00 -0800",
           "metrics": {
             "search_volume": "20000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "قوقل",
+          "created_at": "Wed, 30 Dec 2026 20:10:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
             "growth_percent": null
           }
         }
