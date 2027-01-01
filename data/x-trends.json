@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:18:04.102622+00:00",
+  "updated_at": "2027-01-01T19:04:54.045160+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,26 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سيموني إنزاغي",
-          "created_at": "Fri, 1 Jan 2027 02:30:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "تعليم",
-          "created_at": "Fri, 1 Jan 2027 02:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "بنيامين نتنياهو",
-          "created_at": "Fri, 1 Jan 2027 02:10:00 -0800",
+          "text": "عبد الفتاح السيسي",
+          "created_at": "Fri, 1 Jan 2027 10:50:00 -0800",
           "metrics": {
             "search_volume": "500+",
             "growth_percent": null
@@ -35,35 +17,17 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "مدرب",
-          "created_at": "Fri, 1 Jan 2027 02:10:00 -0800",
+          "text": "روبن نيفيز",
+          "created_at": "Fri, 1 Jan 2027 10:30:00 -0800",
           "metrics": {
-            "search_volume": "200+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طاقة",
-          "created_at": "Fri, 1 Jan 2027 01:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "sydney sixers vs melbourne renegades standings",
-          "created_at": "Fri, 1 Jan 2027 01:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "yeni yılın ilk günü",
-          "created_at": "Fri, 1 Jan 2027 01:00:00 -0800",
+          "text": "tax",
+          "created_at": "Fri, 1 Jan 2027 10:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -71,17 +35,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "abu dhabi",
-          "created_at": "Thu, 31 Dec 2026 23:40:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سفينة",
-          "created_at": "Thu, 31 Dec 2026 23:40:00 -0800",
+          "text": "ترتيب",
+          "created_at": "Fri, 1 Jan 2027 10:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -89,8 +44,53 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "إنستاباي",
-          "created_at": "Thu, 31 Dec 2026 23:30:00 -0800",
+          "text": "al-nassr vs al hilal sfc standings",
+          "created_at": "Fri, 1 Jan 2027 10:20:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سيجارة",
+          "created_at": "Fri, 1 Jan 2027 10:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طهران",
+          "created_at": "Fri, 1 Jan 2027 10:10:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "قواعد تكريم الشهداء والمصابين",
+          "created_at": "Fri, 1 Jan 2027 10:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "saudi arabia 2027 borrowing plan",
+          "created_at": "Fri, 1 Jan 2027 10:10:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سي إن إن",
+          "created_at": "Fri, 1 Jan 2027 09:50:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
