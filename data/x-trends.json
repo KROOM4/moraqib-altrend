@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:54:30.729155+00:00",
+  "updated_at": "2027-01-01T02:48:49.576996+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,10 +8,64 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الذهب اليوم",
+          "created_at": "Thu, 31 Dec 2026 18:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "اصالة نصري",
+          "created_at": "Thu, 31 Dec 2026 16:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "الحرس الوطني",
+          "created_at": "Thu, 31 Dec 2026 16:10:00 -0800",
+          "metrics": {
+            "search_volume": "2000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طريق",
+          "created_at": "Thu, 31 Dec 2026 14:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "وزير التعليم",
+          "created_at": "Thu, 31 Dec 2026 14:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
           "text": "سنه جديده",
           "created_at": "Thu, 31 Dec 2026 13:40:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
+            "growth_percent": 100.0
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سعر البنزين",
+          "created_at": "Thu, 31 Dec 2026 13:30:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
@@ -20,8 +74,8 @@
           "text": "وصول",
           "created_at": "Thu, 31 Dec 2026 13:20:00 -0800",
           "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
+            "search_volume": "200+",
+            "growth_percent": 100.0
           }
         },
         {
@@ -29,70 +83,16 @@
           "text": "عيد رأس السنة",
           "created_at": "Thu, 31 Dec 2026 13:10:00 -0800",
           "metrics": {
-            "search_volume": "5000+",
-            "growth_percent": null
+            "search_volume": "20000+",
+            "growth_percent": 300.0
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "اسعار البنزين",
+          "text": "قرض",
           "created_at": "Thu, 31 Dec 2026 13:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "starry",
-          "created_at": "Thu, 31 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "countdown new year",
-          "created_at": "Thu, 31 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "count down",
-          "created_at": "Thu, 31 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "العد التنازلي",
-          "created_at": "Thu, 31 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "دعاء السنة الجديدة",
-          "created_at": "Thu, 31 Dec 2026 13:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "new year's day",
-          "created_at": "Thu, 31 Dec 2026 12:50:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
             "growth_percent": null
           }
         }
