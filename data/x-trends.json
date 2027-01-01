@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:48:49.576996+00:00",
+  "updated_at": "2027-01-01T11:18:04.102622+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,17 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الذهب اليوم",
-          "created_at": "Thu, 31 Dec 2026 18:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "اصالة نصري",
-          "created_at": "Thu, 31 Dec 2026 16:50:00 -0800",
+          "text": "سيموني إنزاغي",
+          "created_at": "Fri, 1 Jan 2027 02:30:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -26,26 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الحرس الوطني",
-          "created_at": "Thu, 31 Dec 2026 16:10:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "طريق",
-          "created_at": "Thu, 31 Dec 2026 14:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وزير التعليم",
-          "created_at": "Thu, 31 Dec 2026 14:00:00 -0800",
+          "text": "تعليم",
+          "created_at": "Fri, 1 Jan 2027 02:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -53,17 +26,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سنه جديده",
-          "created_at": "Thu, 31 Dec 2026 13:40:00 -0800",
+          "text": "بنيامين نتنياهو",
+          "created_at": "Fri, 1 Jan 2027 02:10:00 -0800",
           "metrics": {
-            "search_volume": "200+",
-            "growth_percent": 100.0
+            "search_volume": "500+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سعر البنزين",
-          "created_at": "Thu, 31 Dec 2026 13:30:00 -0800",
+          "text": "مدرب",
+          "created_at": "Fri, 1 Jan 2027 02:10:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "طاقة",
+          "created_at": "Fri, 1 Jan 2027 01:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sydney sixers vs melbourne renegades standings",
+          "created_at": "Fri, 1 Jan 2027 01:00:00 -0800",
           "metrics": {
             "search_volume": "1000+",
             "growth_percent": null
@@ -71,26 +62,35 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "وصول",
-          "created_at": "Thu, 31 Dec 2026 13:20:00 -0800",
+          "text": "yeni yılın ilk günü",
+          "created_at": "Fri, 1 Jan 2027 01:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "abu dhabi",
+          "created_at": "Thu, 31 Dec 2026 23:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
-            "growth_percent": 100.0
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "عيد رأس السنة",
-          "created_at": "Thu, 31 Dec 2026 13:10:00 -0800",
+          "text": "سفينة",
+          "created_at": "Thu, 31 Dec 2026 23:40:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
-            "growth_percent": 300.0
+            "search_volume": "100+",
+            "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قرض",
-          "created_at": "Thu, 31 Dec 2026 13:10:00 -0800",
+          "text": "إنستاباي",
+          "created_at": "Thu, 31 Dec 2026 23:30:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
