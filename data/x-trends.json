@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:48:36.984379+00:00",
+  "updated_at": "2027-01-02T15:26:19.899561+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,62 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "gold price today",
-          "created_at": "Fri, 1 Jan 2027 23:20:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "rinku singh",
-          "created_at": "Fri, 1 Jan 2027 23:10:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الحرس الثوري الإيراني",
-          "created_at": "Fri, 1 Jan 2027 23:00:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "al jazeera",
-          "created_at": "Fri, 1 Jan 2027 22:00:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "سعر الدولار مقابل الجنيه",
-          "created_at": "Fri, 1 Jan 2027 21:20:00 -0800",
-          "metrics": {
-            "search_volume": "1000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "bbc",
-          "created_at": "Fri, 1 Jan 2027 20:50:00 -0800",
-          "metrics": {
-            "search_volume": "100+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "جمرك",
-          "created_at": "Fri, 1 Jan 2027 20:40:00 -0800",
+          "text": "سندرلاند ضد هال سيتي",
+          "created_at": "Sat, 2 Jan 2027 07:10:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -71,28 +17,82 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "weather",
-          "created_at": "Fri, 1 Jan 2027 20:00:00 -0800",
+          "text": "أسعار الذهب في السعودية",
+          "created_at": "Sat, 2 Jan 2027 07:10:00 -0800",
           "metrics": {
-            "search_volume": "20000+",
+            "search_volume": "500+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الإمارات العربية المتحدة",
-          "created_at": "Fri, 1 Jan 2027 20:00:00 -0800",
+          "text": "ليفانتي ضد فالنسيا",
+          "created_at": "Sat, 2 Jan 2027 07:00:00 -0800",
           "metrics": {
-            "search_volume": "100+",
+            "search_volume": "200+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "emirates",
-          "created_at": "Fri, 1 Jan 2027 19:50:00 -0800",
+          "text": "nottm forest vs fulham",
+          "created_at": "Sat, 2 Jan 2027 07:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "sunderland vs hull",
+          "created_at": "Sat, 2 Jan 2027 07:00:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "brentford vs palace",
+          "created_at": "Sat, 2 Jan 2027 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "500+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "برينتفورد ضد كريستال بالاس",
+          "created_at": "Sat, 2 Jan 2027 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "diriyah vs al-shabab",
+          "created_at": "Sat, 2 Jan 2027 06:40:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "آرسنال ضد إيبسويتش تاون",
+          "created_at": "Sat, 2 Jan 2027 06:20:00 -0800",
           "metrics": {
             "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "فيورنتينا ضد لاتسيو",
+          "created_at": "Sat, 2 Jan 2027 06:20:00 -0800",
+          "metrics": {
+            "search_volume": "200+",
             "growth_percent": null
           }
         }
