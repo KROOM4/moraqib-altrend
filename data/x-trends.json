@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:47:13.925088+00:00",
+  "updated_at": "2027-01-02T07:48:36.984379+00:00",
   "source": "Google Trends",
   "results": [
     {
@@ -8,8 +8,8 @@
       "posts": [
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "iran",
-          "created_at": "Fri, 1 Jan 2027 16:20:00 -0800",
+          "text": "gold price today",
+          "created_at": "Fri, 1 Jan 2027 23:20:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -17,44 +17,8 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "الذهب",
-          "created_at": "Fri, 1 Jan 2027 16:20:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "العربية",
-          "created_at": "Fri, 1 Jan 2027 15:30:00 -0800",
-          "metrics": {
-            "search_volume": "200+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "flightradar24",
-          "created_at": "Fri, 1 Jan 2027 15:10:00 -0800",
-          "metrics": {
-            "search_volume": "500+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ايران",
-          "created_at": "Fri, 1 Jan 2027 14:40:00 -0800",
-          "metrics": {
-            "search_volume": "2000+",
-            "growth_percent": null
-          }
-        },
-        {
-          "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "samsung galaxy s27 ultra",
-          "created_at": "Fri, 1 Jan 2027 14:30:00 -0800",
+          "text": "rinku singh",
+          "created_at": "Fri, 1 Jan 2027 23:10:00 -0800",
           "metrics": {
             "search_volume": "100+",
             "growth_percent": null
@@ -62,17 +26,44 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "leeds united f.c. vs everton f.c. standings",
-          "created_at": "Fri, 1 Jan 2027 14:20:00 -0800",
+          "text": "الحرس الثوري الإيراني",
+          "created_at": "Fri, 1 Jan 2027 23:00:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "1000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "iulia vantur salman khan",
-          "created_at": "Fri, 1 Jan 2027 14:20:00 -0800",
+          "text": "al jazeera",
+          "created_at": "Fri, 1 Jan 2027 22:00:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "سعر الدولار مقابل الجنيه",
+          "created_at": "Fri, 1 Jan 2027 21:20:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "bbc",
+          "created_at": "Fri, 1 Jan 2027 20:50:00 -0800",
+          "metrics": {
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "جمرك",
+          "created_at": "Fri, 1 Jan 2027 20:40:00 -0800",
           "metrics": {
             "search_volume": "200+",
             "growth_percent": null
@@ -80,19 +71,28 @@
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "قواعد تكريم الشهداء والمصابين ام القرى",
-          "created_at": "Fri, 1 Jan 2027 13:00:00 -0800",
+          "text": "weather",
+          "created_at": "Fri, 1 Jan 2027 20:00:00 -0800",
           "metrics": {
-            "search_volume": "500+",
+            "search_volume": "20000+",
             "growth_percent": null
           }
         },
         {
           "id": "https://trends.google.com/trending/rss?geo=SA",
-          "text": "ليدز ضد إيفرتون",
-          "created_at": "Fri, 1 Jan 2027 11:20:00 -0800",
+          "text": "الإمارات العربية المتحدة",
+          "created_at": "Fri, 1 Jan 2027 20:00:00 -0800",
           "metrics": {
-            "search_volume": "2000+",
+            "search_volume": "100+",
+            "growth_percent": null
+          }
+        },
+        {
+          "id": "https://trends.google.com/trending/rss?geo=SA",
+          "text": "emirates",
+          "created_at": "Fri, 1 Jan 2027 19:50:00 -0800",
+          "metrics": {
+            "search_volume": "1000+",
             "growth_percent": null
           }
         }
